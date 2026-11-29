@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:43:54+00:00",
+  "generated_at": "2026-11-29T15:45:27+00:00",
   "default_since_year": 2015,
   "author_windows": {
     "Peter Hall": 2015,
@@ -39,56 +39,56 @@
     "Peter Hall": {
       "since_year": 2015,
       "works_by_identifier": {
-        "orcid": 190
+        "orcid": 157
       },
-      "already_filed": 190,
+      "already_filed": 157,
       "new_candidates": 0,
       "version_updates": 0
     },
     "Mark Stares": {
       "since_year": 2020,
       "works_by_identifier": {
-        "orcid": 50
+        "orcid": 38
       },
-      "already_filed": 50,
+      "already_filed": 38,
       "new_candidates": 0,
       "version_updates": 0
     },
     "Elizabeth Lemmon": {
       "since_year": 2015,
       "works_by_identifier": {
-        "orcid": 17
+        "orcid": 16
       },
-      "already_filed": 17,
+      "already_filed": 16,
       "new_candidates": 0,
       "version_updates": 0
     },
     "Azadeh Abravan": {
       "since_year": 2026,
       "works_by_identifier": {
-        "orcid": 12
+        "orcid": 5
       },
-      "already_filed": 12,
+      "already_filed": 5,
       "new_candidates": 0,
       "version_updates": 0
     },
     "Sam McInerney": {
       "since_year": 2025,
       "works_by_identifier": {
-        "orcid": 3,
-        "openalex_id:A5011143294": 3
+        "orcid": 2,
+        "openalex_id:A5011143294": 2
       },
-      "already_filed": 3,
+      "already_filed": 2,
       "new_candidates": 0,
       "version_updates": 0
     },
     "Giovanni Tramonti": {
       "since_year": 2015,
       "works_by_identifier": {
-        "orcid": 10,
-        "openalex_id:A5019431269": 10
+        "orcid": 7,
+        "openalex_id:A5019431269": 7
       },
-      "already_filed": 10,
+      "already_filed": 7,
       "new_candidates": 0,
       "version_updates": 0
     },
@@ -167,9 +167,9 @@
     "Maheva Vallet": {
       "since_year": 2019,
       "works_by_identifier": {
-        "orcid": 19
+        "orcid": 14
       },
-      "already_filed": 19,
+      "already_filed": 14,
       "new_candidates": 0,
       "version_updates": 0
     },
@@ -203,10 +203,10 @@
     "Iain Phillips": {
       "since_year": 2025,
       "works_by_identifier": {
-        "orcid": 19,
-        "openalex_id:A5055439029": 19
+        "orcid": 18,
+        "openalex_id:A5055439029": 18
       },
-      "already_filed": 19,
+      "already_filed": 18,
       "new_candidates": 0,
       "version_updates": 0
     }
