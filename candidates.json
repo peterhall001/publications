@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:45:27+00:00",
+  "generated_at": "2026-11-30T19:35:12+00:00",
   "default_since_year": 2015,
   "author_windows": {
     "Peter Hall": 2015,
@@ -22,8 +22,326 @@
     "Nick Fethers": 2025,
     "Iain Phillips": 2025
   },
-  "count": 0,
-  "candidates": [],
+  "count": 1,
+  "candidates": [
+    {
+      "doi": "10.1038/s41591-024-03261-7",
+      "title": "Trastuzumab deruxtecan in HER2-positive advanced breast cancer with or without brain metastases: a phase 3b/4 trial",
+      "year": 2024,
+      "venue": "Nature Medicine",
+      "volume": "30",
+      "issue": "12",
+      "pages": "3717-3727",
+      "cited_by_count": 298,
+      "authors": [
+        "Nadia Harbeck",
+        "Eva Ciruelos",
+        "Guy Jérusalem",
+        "Volkmar Müller",
+        "Naoki Niikura",
+        "Giuseppe Viale",
+        "Rupert Bartsch",
+        "Christian Kurzeder",
+        "Michaela Jane Higgins",
+        "Roisín M. Connolly",
+        "Sally E. Baron-Hay",
+        "María Gión",
+        "Valentina Guarneri",
+        "Giampaolo Bianchini",
+        "Hans P. M. W. Wildiers",
+        "Santiago Escrivá-de-Romaní",
+        "Manoj Prahladan",
+        "Helen Bridge",
+        "Nataliya Kuptsova‐Clarkson",
+        "Nana Scotto",
+        "Sunil Verma",
+        "NU Lin",
+        "the DESTINY-Breast12 study group",
+        "Belinda Jane Yeo",
+        "Nicole McCarthy",
+        "Amelia McCartney",
+        "Timothy Clay",
+        "Nicholas Murray",
+        "Andrea Gombos",
+        "Joëlle Collignon",
+        "Eveline De Cuypere",
+        "Katarzyna Jerzak",
+        "Stephen Chia",
+        "Maja V. Maraldo",
+        "Jeanette Rønlev",
+        "Eva Brix",
+        "Minna Tanner",
+        "Johanna Mattson",
+        "Riikka Huovinen",
+        "Pauline Wimberger",
+        "Mattea Reinisch",
+        "Hans Tesch",
+        "Michael Untch",
+        "Peter Andreas Fasching",
+        "Tjoung-Won Park-Simon",
+        "J Tio",
+        "Michael Braun",
+        "Eva Maria Grischke",
+        "Frederik Marmé",
+        "Marion van Mackelenbergh"
+      ],
+      "metadata_source": "crossref+openalex",
+      "matched_authors": [
+        "Peter Hall"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Nadia",
+          "lastName": "Harbeck"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Eva",
+          "lastName": "Ciruelos"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Guy",
+          "lastName": "Jerusalem"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Volkmar",
+          "lastName": "Müller"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Naoki",
+          "lastName": "Niikura"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Giuseppe",
+          "lastName": "Viale"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Rupert",
+          "lastName": "Bartsch"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Christian",
+          "lastName": "Kurzeder"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Michaela J.",
+          "lastName": "Higgins"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Roisin M.",
+          "lastName": "Connolly"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sally",
+          "lastName": "Baron-Hay"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "María",
+          "lastName": "Gión"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Valentina",
+          "lastName": "Guarneri"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Giampaolo",
+          "lastName": "Bianchini"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hans",
+          "lastName": "Wildiers"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Santiago",
+          "lastName": "Escrivá-de-Romaní"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Manoj",
+          "lastName": "Prahladan"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Helen",
+          "lastName": "Bridge"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Nataliya",
+          "lastName": "Kuptsova-Clarkson"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Nana",
+          "lastName": "Scotto"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sunil",
+          "lastName": "Verma"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Nancy U.",
+          "lastName": "Lin"
+        },
+        {
+          "creatorType": "author",
+          "name": "the DESTINY-Breast12 study group"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Belinda",
+          "lastName": "Yeo"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Nicole",
+          "lastName": "McCarthy"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Amelia",
+          "lastName": "McCartney"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Timothy",
+          "lastName": "Clay"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Nicholas",
+          "lastName": "Murray"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Andrea",
+          "lastName": "Gombos"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Joëlle",
+          "lastName": "Collignon"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Eveline",
+          "lastName": "De Cuypere"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Katarzyna",
+          "lastName": "Jerzak"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Stephen",
+          "lastName": "Chia"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Maja",
+          "lastName": "Maraldo"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jeanette",
+          "lastName": "Rønlev"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Eva",
+          "lastName": "Brix"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Minna",
+          "lastName": "Tanner"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Johanna",
+          "lastName": "Mattson"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Riikka",
+          "lastName": "Huovinen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Pauline",
+          "lastName": "Wimberger"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Mattea",
+          "lastName": "Reinisch"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hans",
+          "lastName": "Tesch"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Michael",
+          "lastName": "Untch"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Peter",
+          "lastName": "Fasching"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Tjoung-Won",
+          "lastName": "Park-Simon"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Joke",
+          "lastName": "Tio"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Michael",
+          "lastName": "Braun"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Eva Maria",
+          "lastName": "Grischke"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Frederik",
+          "lastName": "Marmé"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Marion",
+          "lastName": "van Mackelenbergh"
+        }
+      ]
+    }
+  ],
   "version_update_count": 0,
   "version_updates": [],
   "authors_with_no_works": [
@@ -39,10 +357,10 @@
     "Peter Hall": {
       "since_year": 2015,
       "works_by_identifier": {
-        "orcid": 157
+        "orcid": 158
       },
       "already_filed": 157,
-      "new_candidates": 0,
+      "new_candidates": 1,
       "version_updates": 0
     },
     "Mark Stares": {
