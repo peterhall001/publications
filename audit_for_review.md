@@ -1,8 +1,8 @@
 # PubMed audit
 
-Generated 2026-11-01 14:09 UTC. Indexed 205 Web-Publications, 1 Review, 201 Rejected Zotero items.
+Generated 2026-12-02 04:09 UTC. Indexed 209 Web-Publications, 0 Review, 213 Rejected Zotero items.
 
-**20 missing**, 2 version updates, 177 already filed.
+**21 missing**, 2 version updates, 179 already filed.
 
 Zotero: not written (AUDIT_WRITE_ZOTERO is not 1). Dry run.
 
@@ -10,6 +10,7 @@ Missing means PubMed lists the paper under a team member with an Edinburgh affil
 
 ## Missing
 
+- **2026** Imaging biomarkers for early detection, monitoring, and prediction of treatment- related side effects after radiotherapy: A scoping review — _Research square_ · [10.21203/rs.3.rs-11296636/v1](https://doi.org/10.21203/rs.3.rs-11296636/v1) · [PMID 42999338](https://pubmed.ncbi.nlm.nih.gov/42999338/) · Azadeh Abravan
 - **2026** Use of routine quality metrics to describe disparities in cancer care: A narrative review & thematic analysis — _Journal of cancer policy_ · [10.1016/j.jcpo.2026.100797](https://doi.org/10.1016/j.jcpo.2026.100797) · [PMID 42710809](https://pubmed.ncbi.nlm.nih.gov/42710809/) · Peter Hall, Elizabeth Lemmon
 - **2026** The work of the consultation in general practice: a comparison of affluent and deprived areas of Scotland using a novel consultation workload index — _BJGP open_ · [10.3399/bjgpo.2025.0103](https://doi.org/10.3399/bjgpo.2025.0103) · [PMID 41062247](https://pubmed.ncbi.nlm.nih.gov/41062247/) · Lauren Ng
 - **2026** Role of GP empathy on patient-reported outcomes in telephone consultations: a cross-sectional study with validation of the Consultation and Relational Empathy (CARE) Measure — _The British journal of general practice : the journal of the Royal College of General Practitioners_ · [10.3399/bjgp.2025.0475](https://doi.org/10.3399/bjgp.2025.0475) · [PMID 41136238](https://pubmed.ncbi.nlm.nih.gov/41136238/) · Lauren Ng
@@ -42,21 +43,21 @@ Title matches a filed item under a different DOI. Replace the DOI on the filed i
 
 | Author | Term | From | PubMed hits | Edinburgh on own entry | Present | Version updates | Missing |
 |---|---|---|---|---|---|---|---|
-| Peter Hall | `Hall P[Author]` | 2015 | 209 | 142 | 133 | 1 | 8 |
+| Peter Hall | `Hall P[Author]` | 2015 | 211 | 144 | 135 | 1 | 8 |
 | Mark Stares | `Stares M[Author]` | 2020 | 29 | 28 | 25 | 0 | 3 |
 | Elizabeth Lemmon | `Lemmon E[Author]` | 2015 | 11 | 10 | 8 | 0 | 2 |
-| Azadeh Abravan | `Abravan A[Author]` | 2026 | 5 | 5 | 5 | 0 | 0 |
+| Azadeh Abravan | `Abravan A[Author]` | 2026 | 6 | 6 | 5 | 0 | 1 |
 | Sam McInerney | `McInerney S[Author]` | 2025 | 3 | 3 | 1 | 0 | 2 |
 | Giovanni Tramonti | `Tramonti G[Author]` | 2015 | 8 | 8 | 8 | 0 | 0 |
 | Piyumanga Karunaratne | `Karunaratne P[Author]` | 2020 | 2 | 2 | 1 | 0 | 1 |
 | Sean Foley | `Foley S[Author]` | 2026 | 1 | 0 | 0 | 0 | 0 |
-| Colin McLean | `McLean C[Author]` | 2021 | 15 | 10 | 9 | 0 | 1 |
+| Colin McLean | `McLean C[Author]` | 2021 | 18 | 12 | 11 | 0 | 1 |
 | Maxine de Araujo | `de Araujo M[Author]` | 2023 | 1 | 0 | 0 | 0 | 0 |
 | Oliver Llewellyn | `Llewellyn O[Author]` | 2026 | 1 | 1 | 0 | 0 | 1 |
 | Laura Hewitt | `Hewitt L[Author]` | 2026 | 0 | 0 | 0 | 0 | 0 |
-| Nicola Symmers | `Symmers N[Author]` | 2019 | 1 | 1 | 1 | 0 | 0 |
+| Nicola Symmers | `Symmers N[Author]` | 2019 | 3 | 3 | 3 | 0 | 0 |
 | Lauren Ng | `Ng L[Author]` | 2026 | 7 | 6 | 1 | 0 | 5 |
-| Maheva Vallet | `Vallet M[Author]` | 2019 | 13 | 12 | 11 | 1 | 0 |
+| Maheva Vallet | `Vallet M[Author]` | 2019 | 15 | 14 | 13 | 1 | 0 |
 | Marek Atter | `Atter M[Author]` | 2020 | 9 | 8 | 7 | 1 | 0 |
 | Elliot Erskine | `Erskine E[Author]` | 2025 | 0 | 0 | 0 | 0 | 0 |
 | Nick Fethers | `Fethers N[Author]` | 2025 | 0 | 0 | 0 | 0 | 0 |

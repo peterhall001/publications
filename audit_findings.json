@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-01T14:09:37+00:00",
+  "generated_at": "2026-12-02T04:09:59+00:00",
   "query_template": "(<author term>) AND (Edinburgh[Affiliation]) AND (<since_year>:<this year>[PDAT])",
   "indexed": {
-    "Web-Publications": 205,
-    "Review": 1,
-    "Rejected": 201
+    "Web-Publications": 209,
+    "Review": 0,
+    "Rejected": 213
   },
   "counts": {
-    "missing": 20,
+    "missing": 21,
     "version_update": 2,
-    "present": 177
+    "present": 179
   },
   "zotero_write": {
     "enabled": false,
@@ -21,9 +21,9 @@
       "term": "Hall P[Author]",
       "query": "(Hall P[Author]) AND (Edinburgh[Affiliation]) AND (2015:2026[PDAT])",
       "since_year": 2015,
-      "hits": 209,
-      "bound": 142,
-      "present": 133,
+      "hits": 211,
+      "bound": 144,
+      "present": 135,
       "version_update": 1,
       "missing": 8
     },
@@ -51,11 +51,11 @@
       "term": "Abravan A[Author]",
       "query": "(Abravan A[Author]) AND (Edinburgh[Affiliation]) AND (2026:2026[PDAT])",
       "since_year": 2026,
-      "hits": 5,
-      "bound": 5,
+      "hits": 6,
+      "bound": 6,
       "present": 5,
       "version_update": 0,
-      "missing": 0
+      "missing": 1
     },
     "Sam McInerney": {
       "term": "McInerney S[Author]",
@@ -101,9 +101,9 @@
       "term": "McLean C[Author]",
       "query": "(McLean C[Author]) AND (Edinburgh[Affiliation]) AND (2021:2026[PDAT])",
       "since_year": 2021,
-      "hits": 15,
-      "bound": 10,
-      "present": 9,
+      "hits": 18,
+      "bound": 12,
+      "present": 11,
       "version_update": 0,
       "missing": 1
     },
@@ -141,9 +141,9 @@
       "term": "Symmers N[Author]",
       "query": "(Symmers N[Author]) AND (Edinburgh[Affiliation]) AND (2019:2026[PDAT])",
       "since_year": 2019,
-      "hits": 1,
-      "bound": 1,
-      "present": 1,
+      "hits": 3,
+      "bound": 3,
+      "present": 3,
       "version_update": 0,
       "missing": 0
     },
@@ -161,9 +161,9 @@
       "term": "Vallet M[Author]",
       "query": "(Vallet M[Author]) AND (Edinburgh[Affiliation]) AND (2019:2026[PDAT])",
       "since_year": 2019,
-      "hits": 13,
-      "bound": 12,
-      "present": 11,
+      "hits": 15,
+      "bound": 14,
+      "present": 13,
       "version_update": 1,
       "missing": 0
     },
@@ -209,6 +209,25 @@
     }
   },
   "findings": [
+    {
+      "pmid": "42999338",
+      "doi": "10.21203/rs.3.rs-11296636/v1",
+      "title": "Imaging biomarkers for early detection, monitoring, and prediction of treatment- related side effects after radiotherapy: A scoping review",
+      "year": 2026,
+      "date": "2026 Oct 18",
+      "venue": "Research square",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "publication_types": [
+        "Journal Article",
+        "Preprint"
+      ],
+      "matched_authors": [
+        "Azadeh Abravan"
+      ],
+      "status": "missing"
+    },
     {
       "pmid": "42710809",
       "doi": "10.1016/j.jcpo.2026.100797",
@@ -644,6 +663,63 @@
         "title": "Targeted Inactivation of Rin3 Increases Trabecular Bone Mass by Reducing Bone Resorption and Favouring Bone Formation"
       },
       "title_score": 0.944
+    },
+    {
+      "pmid": "43025859",
+      "doi": "10.1002/pds.70526",
+      "title": "HEalth Data Research OMOP Network (HERON-UK), A Real-World Evidence Federated Network of Hospital and Primary Care Electronic Health Records Including 57 Million Individuals and 7 Data Partners in the United Kingdom",
+      "year": 2026,
+      "date": "2026 Nov",
+      "venue": "Pharmacoepidemiology and drug safety",
+      "volume": "35",
+      "issue": "11",
+      "pages": "",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "matched_authors": [
+        "Peter Hall",
+        "Colin McLean",
+        "Nicola Symmers",
+        "Maheva Vallet"
+      ],
+      "status": "present",
+      "filed": {
+        "collection": "Web-Publications",
+        "key": "V2M7QPXA",
+        "doi": "10.1002/pds.70526",
+        "title": "<scp>HEalth</scp>\n                    Data Research\n                    <scp>OMOP</scp>\n                    Network (\n                    <scp>HERON</scp>\n                    ‐\n                    <scp>UK</scp>\n                    ), A Real‐World Evidence Federated Network of Hospital and Primary Care Electronic Health Records Including 57 Million Individuals and 7 Data Partners in the United Kingdom"
+      },
+      "title_score": 1.0
+    },
+    {
+      "pmid": "42974914",
+      "doi": "10.1093/eurpub/ckag198",
+      "title": "Patterns and potential indications of WHO AWaRe Watch antibiotic use across UK community and hospital care: a national observational study",
+      "year": 2026,
+      "date": "2026 Oct 09",
+      "venue": "European journal of public health",
+      "volume": "36",
+      "issue": "6",
+      "pages": "",
+      "publication_types": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "matched_authors": [
+        "Peter Hall",
+        "Colin McLean",
+        "Nicola Symmers",
+        "Maheva Vallet"
+      ],
+      "status": "present",
+      "filed": {
+        "collection": "Web-Publications",
+        "key": "MIHCQ8PD",
+        "doi": "10.1093/eurpub/ckag198",
+        "title": "Patterns and potential indications of WHO AWaRe Watch antibiotic use across UK community and hospital care: a national observational study"
+      },
+      "title_score": 1.0
     },
     {
       "pmid": "42901538",
@@ -1632,7 +1708,8 @@
       "issue": "1",
       "pages": "81",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
       ],
       "matched_authors": [
         "Peter Hall"
