@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T19:34:53+00:00",
+  "generated_at": "2026-12-02T03:14:47+00:00",
   "source": {
     "zotero_group": "4536042",
     "zotero_collection": "X3G67CXM",
-    "zotero_library_version": "3697"
+    "zotero_library_version": "3708"
   },
-  "count": 207,
+  "count": 209,
   "doi_backfilled": 0,
   "publications": [
     {
@@ -266,7 +266,7 @@
       "doi": "10.1038/s41416-026-03519-6",
       "url": "https://doi.org/10.1038/s41416-026-03519-6",
       "doi_source": "zotero",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41416-026-03519-6.pdf",
       "enriched": true
@@ -1488,6 +1488,77 @@
       "cited_by_count": 0,
       "is_oa": true,
       "oa_url": "https://doi.org/10.1097/spc.0000000000000818",
+      "enriched": true
+    },
+    {
+      "zotero_key": "NJ5FPCA8",
+      "item_type": "journalArticle",
+      "title": "Imaging Biomarkers for Early Detection, Monitoring and Prediction of Radiotherapy-Related Side Effects – A Scoping Review",
+      "authors": [
+        {
+          "family": "West",
+          "given": "N.A."
+        },
+        {
+          "family": "Gioscio",
+          "given": "E."
+        },
+        {
+          "family": "Abravan",
+          "given": "A."
+        },
+        {
+          "family": "Shortall",
+          "given": "J."
+        },
+        {
+          "family": "Rambaldi Guidasci",
+          "given": "G."
+        },
+        {
+          "family": "Panettieri",
+          "given": "V."
+        },
+        {
+          "family": "Farris",
+          "given": "D."
+        },
+        {
+          "family": "van Luijk",
+          "given": "P."
+        },
+        {
+          "family": "Fuller",
+          "given": "C.D."
+        },
+        {
+          "family": "Fiorino",
+          "given": "C."
+        },
+        {
+          "family": "Jeraj",
+          "given": "R."
+        },
+        {
+          "family": "Rancati",
+          "given": "T."
+        },
+        {
+          "family": "Humbert-Vidan",
+          "given": "L."
+        }
+      ],
+      "year": "2026",
+      "venue": "International Journal of Radiation Oncology*Biology*Physics",
+      "volume": "126",
+      "issue": "1",
+      "pages": "e536-e537",
+      "doi": "10.1016/j.ijrobp.2026.06.1831",
+      "url": "https://doi.org/10.1016/j.ijrobp.2026.06.1831",
+      "doi_source": "zotero",
+      "cited_by_count": 0,
+      "is_oa": false,
+      "oa_url": null,
       "enriched": true
     },
     {
@@ -4582,7 +4653,7 @@
       "doi": "10.1001/jama.2024.23898",
       "url": "https://doi.org/10.1001/jama.2024.23898",
       "doi_source": "zotero",
-      "cited_by_count": 53,
+      "cited_by_count": 54,
       "is_oa": true,
       "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11603374/bin/jama-e2423898-s001.pdf",
       "enriched": true
@@ -7076,6 +7147,225 @@
       "enriched": true
     },
     {
+      "zotero_key": "S2TZT4Z4",
+      "item_type": "journalArticle",
+      "title": "Trastuzumab deruxtecan in HER2-positive advanced breast cancer with or without brain metastases: a phase 3b/4 trial",
+      "authors": [
+        {
+          "family": "Harbeck",
+          "given": "Nadia"
+        },
+        {
+          "family": "Ciruelos",
+          "given": "Eva"
+        },
+        {
+          "family": "Jerusalem",
+          "given": "Guy"
+        },
+        {
+          "family": "Müller",
+          "given": "Volkmar"
+        },
+        {
+          "family": "Niikura",
+          "given": "Naoki"
+        },
+        {
+          "family": "Viale",
+          "given": "Giuseppe"
+        },
+        {
+          "family": "Bartsch",
+          "given": "Rupert"
+        },
+        {
+          "family": "Kurzeder",
+          "given": "Christian"
+        },
+        {
+          "family": "Higgins",
+          "given": "Michaela J."
+        },
+        {
+          "family": "Connolly",
+          "given": "Roisin M."
+        },
+        {
+          "family": "Baron-Hay",
+          "given": "Sally"
+        },
+        {
+          "family": "Gión",
+          "given": "María"
+        },
+        {
+          "family": "Guarneri",
+          "given": "Valentina"
+        },
+        {
+          "family": "Bianchini",
+          "given": "Giampaolo"
+        },
+        {
+          "family": "Wildiers",
+          "given": "Hans"
+        },
+        {
+          "family": "Escrivá-de-Romaní",
+          "given": "Santiago"
+        },
+        {
+          "family": "Prahladan",
+          "given": "Manoj"
+        },
+        {
+          "family": "Bridge",
+          "given": "Helen"
+        },
+        {
+          "family": "Kuptsova-Clarkson",
+          "given": "Nataliya"
+        },
+        {
+          "family": "Scotto",
+          "given": "Nana"
+        },
+        {
+          "family": "Verma",
+          "given": "Sunil"
+        },
+        {
+          "family": "Lin",
+          "given": "Nancy U."
+        },
+        {
+          "family": "the DESTINY-Breast12 study group",
+          "given": ""
+        },
+        {
+          "family": "Yeo",
+          "given": "Belinda"
+        },
+        {
+          "family": "McCarthy",
+          "given": "Nicole"
+        },
+        {
+          "family": "McCartney",
+          "given": "Amelia"
+        },
+        {
+          "family": "Clay",
+          "given": "Timothy"
+        },
+        {
+          "family": "Murray",
+          "given": "Nicholas"
+        },
+        {
+          "family": "Gombos",
+          "given": "Andrea"
+        },
+        {
+          "family": "Collignon",
+          "given": "Joëlle"
+        },
+        {
+          "family": "De Cuypere",
+          "given": "Eveline"
+        },
+        {
+          "family": "Jerzak",
+          "given": "Katarzyna"
+        },
+        {
+          "family": "Chia",
+          "given": "Stephen"
+        },
+        {
+          "family": "Maraldo",
+          "given": "Maja"
+        },
+        {
+          "family": "Rønlev",
+          "given": "Jeanette"
+        },
+        {
+          "family": "Brix",
+          "given": "Eva"
+        },
+        {
+          "family": "Tanner",
+          "given": "Minna"
+        },
+        {
+          "family": "Mattson",
+          "given": "Johanna"
+        },
+        {
+          "family": "Huovinen",
+          "given": "Riikka"
+        },
+        {
+          "family": "Wimberger",
+          "given": "Pauline"
+        },
+        {
+          "family": "Reinisch",
+          "given": "Mattea"
+        },
+        {
+          "family": "Tesch",
+          "given": "Hans"
+        },
+        {
+          "family": "Untch",
+          "given": "Michael"
+        },
+        {
+          "family": "Fasching",
+          "given": "Peter"
+        },
+        {
+          "family": "Park-Simon",
+          "given": "Tjoung-Won"
+        },
+        {
+          "family": "Tio",
+          "given": "Joke"
+        },
+        {
+          "family": "Braun",
+          "given": "Michael"
+        },
+        {
+          "family": "Grischke",
+          "given": "Eva Maria"
+        },
+        {
+          "family": "Marmé",
+          "given": "Frederik"
+        },
+        {
+          "family": "van Mackelenbergh",
+          "given": "Marion"
+        }
+      ],
+      "year": "2024",
+      "venue": "Nature Medicine",
+      "volume": "30",
+      "issue": "12",
+      "pages": "3717-3727",
+      "doi": "10.1038/s41591-024-03261-7",
+      "url": "https://doi.org/10.1038/s41591-024-03261-7",
+      "doi_source": "zotero",
+      "cited_by_count": 299,
+      "is_oa": true,
+      "oa_url": "https://www.nature.com/articles/s41591-024-03261-7.pdf",
+      "enriched": true
+    },
+    {
       "zotero_key": "76K3BWHN",
       "item_type": "journalArticle",
       "title": "Validation of the Scottish Inflammatory Prognostic Score (SIPS) in NSCLC Patients Treated with First-Line Pembrolizumab",
@@ -7612,7 +7902,7 @@
       "doi": "10.1016/j.annonc.2023.10.001",
       "url": "https://doi.org/10.1016/j.annonc.2023.10.001",
       "doi_source": "zotero",
-      "cited_by_count": 287,
+      "cited_by_count": 288,
       "is_oa": true,
       "oa_url": "https://www.annalsofoncology.org/article/S0923753423040188/pdf",
       "enriched": true
@@ -8399,7 +8689,7 @@
       "doi": "10.1161/circulationaha.123.064274",
       "url": "https://doi.org/10.1161/circulationaha.123.064274",
       "doi_source": "zotero",
-      "cited_by_count": 114,
+      "cited_by_count": 118,
       "is_oa": true,
       "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.123.064274",
       "enriched": true
@@ -10307,7 +10597,7 @@
       "doi": "10.1016/s1470-2045(21)00589-1",
       "url": "https://doi.org/10.1016/s1470-2045(21)00589-1",
       "doi_source": "zotero",
-      "cited_by_count": 598,
+      "cited_by_count": 599,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1470204521005891/pdf",
       "enriched": true
@@ -15572,7 +15862,7 @@
       "doi": "10.2217/imt-2016-0150",
       "url": "https://doi.org/10.2217/imt-2016-0150",
       "doi_source": "zotero",
-      "cited_by_count": 214,
+      "cited_by_count": 215,
       "is_oa": true,
       "oa_url": "http://hdl.handle.net/10400.1/13131",
       "enriched": true
