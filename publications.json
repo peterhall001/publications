@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T03:14:47+00:00",
+  "generated_at": "2026-12-03T07:57:34+00:00",
   "source": {
     "zotero_group": "4536042",
     "zotero_collection": "X3G67CXM",
@@ -3452,7 +3452,7 @@
       "doi": "10.1016/j.radonc.2026.111722",
       "url": "https://doi.org/10.1016/j.radonc.2026.111722",
       "doi_source": "zotero",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "is_oa": true,
       "oa_url": "https://www.research.ed.ac.uk/en/publications/1ab2ec88-5e16-4b78-b774-b032b8a7c1eb",
       "enriched": true
@@ -4575,8 +4575,8 @@
       "url": "https://doi.org/10.1016/j.jval.2025.09.1962",
       "doi_source": "zotero",
       "cited_by_count": 0,
-      "is_oa": false,
-      "oa_url": null,
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1016/j.jval.2025.09.1962",
       "enriched": true
     },
     {
@@ -4653,7 +4653,7 @@
       "doi": "10.1001/jama.2024.23898",
       "url": "https://doi.org/10.1001/jama.2024.23898",
       "doi_source": "zotero",
-      "cited_by_count": 54,
+      "cited_by_count": 55,
       "is_oa": true,
       "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11603374/bin/jama-e2423898-s001.pdf",
       "enriched": true
@@ -6505,7 +6505,7 @@
       "doi": "10.1016/j.breast.2024.103728",
       "url": "https://doi.org/10.1016/j.breast.2024.103728",
       "doi_source": "zotero",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "is_oa": true,
       "oa_url": "https://www.thebreastonline.com/article/S0960977624000596/pdf",
       "enriched": true
@@ -6654,7 +6654,7 @@
       "doi": "10.3310/aptu2400",
       "url": "https://doi.org/10.3310/aptu2400",
       "doi_source": "zotero",
-      "cited_by_count": 3,
+      "cited_by_count": 4,
       "is_oa": true,
       "oa_url": "https://doi.org/10.3310/aptu2400",
       "enriched": true
@@ -7360,7 +7360,7 @@
       "doi": "10.1038/s41591-024-03261-7",
       "url": "https://doi.org/10.1038/s41591-024-03261-7",
       "doi_source": "zotero",
-      "cited_by_count": 299,
+      "cited_by_count": 300,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41591-024-03261-7.pdf",
       "enriched": true
@@ -8416,7 +8416,7 @@
       "doi": "10.3390/cancers15235502",
       "url": "https://doi.org/10.3390/cancers15235502",
       "doi_source": "zotero",
-      "cited_by_count": 19,
+      "cited_by_count": 20,
       "is_oa": true,
       "oa_url": "https://www.mdpi.com/2072-6694/15/23/5502/pdf?version=1700564980",
       "enriched": true
@@ -8689,7 +8689,7 @@
       "doi": "10.1161/circulationaha.123.064274",
       "url": "https://doi.org/10.1161/circulationaha.123.064274",
       "doi_source": "zotero",
-      "cited_by_count": 118,
+      "cited_by_count": 119,
       "is_oa": true,
       "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.123.064274",
       "enriched": true
@@ -10597,7 +10597,7 @@
       "doi": "10.1016/s1470-2045(21)00589-1",
       "url": "https://doi.org/10.1016/s1470-2045(21)00589-1",
       "doi_source": "zotero",
-      "cited_by_count": 599,
+      "cited_by_count": 600,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1470204521005891/pdf",
       "enriched": true
@@ -13341,7 +13341,7 @@
       "doi_source": "zotero",
       "cited_by_count": 62,
       "is_oa": true,
-      "oa_url": "https://erj.ersjournals.com/content/erj/56/5/2000118.full.pdf",
+      "oa_url": "https://publications.ersnet.org/content/erj/56/5/2000118.full.pdf",
       "enriched": true
     },
     {
@@ -14731,7 +14731,7 @@
       "doi_source": "zotero",
       "cited_by_count": 51,
       "is_oa": true,
-      "oa_url": "http://europepmc.org/pmc/articles/PMC7055686",
+      "oa_url": "https://europepmc.org/articles/PMC7055686",
       "enriched": true
     },
     {
@@ -16566,7 +16566,7 @@
       "doi": "10.1056/nejmoa1514493",
       "url": "https://doi.org/10.1056/nejmoa1514493",
       "doi_source": "zotero",
-      "cited_by_count": 684,
+      "cited_by_count": 685,
       "is_oa": true,
       "oa_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1514493?articleTools=true",
       "enriched": true
