@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T07:57:34+00:00",
+  "generated_at": "2026-12-04T15:10:33+00:00",
   "source": {
     "zotero_group": "4536042",
     "zotero_collection": "X3G67CXM",
@@ -3405,7 +3405,7 @@
       "venue": "JAMA Oncology",
       "volume": "12",
       "issue": "10",
-      "pages": "1098–1098",
+      "pages": "1098–1106",
       "doi": "10.1001/jamaoncol.2026.2833",
       "url": "https://doi.org/10.1001/jamaoncol.2026.2833",
       "doi_source": "zotero",
@@ -3876,7 +3876,7 @@
       "doi": "10.1016/j.jaccao.2025.06.003",
       "url": "https://doi.org/10.1016/j.jaccao.2025.06.003",
       "doi_source": "zotero",
-      "cited_by_count": 11,
+      "cited_by_count": 12,
       "is_oa": true,
       "oa_url": "https://doi.org/10.1016/j.jaccao.2025.06.003",
       "enriched": true
@@ -5561,7 +5561,7 @@
       "doi": "10.3390/cancers17203329",
       "url": "https://doi.org/10.3390/cancers17203329",
       "doi_source": "zotero",
-      "cited_by_count": 6,
+      "cited_by_count": 7,
       "is_oa": true,
       "oa_url": "https://www.mdpi.com/2072-6694/17/20/3329/pdf?version=1760544513",
       "enriched": true
@@ -5750,7 +5750,7 @@
       "doi": "10.1002/path.6377",
       "url": "https://doi.org/10.1002/path.6377",
       "doi_source": "zotero",
-      "cited_by_count": 5,
+      "cited_by_count": 6,
       "is_oa": true,
       "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/path.6377",
       "enriched": true
@@ -6873,7 +6873,7 @@
       "doi": "10.1016/s1474-4422(24)00096-6",
       "url": "https://doi.org/10.1016/s1474-4422(24)00096-6",
       "doi_source": "zotero",
-      "cited_by_count": 23,
+      "cited_by_count": 25,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1474442224000966/pdf",
       "enriched": true
@@ -7360,7 +7360,7 @@
       "doi": "10.1038/s41591-024-03261-7",
       "url": "https://doi.org/10.1038/s41591-024-03261-7",
       "doi_source": "zotero",
-      "cited_by_count": 300,
+      "cited_by_count": 302,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41591-024-03261-7.pdf",
       "enriched": true
@@ -8689,7 +8689,7 @@
       "doi": "10.1161/circulationaha.123.064274",
       "url": "https://doi.org/10.1161/circulationaha.123.064274",
       "doi_source": "zotero",
-      "cited_by_count": 119,
+      "cited_by_count": 122,
       "is_oa": true,
       "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.123.064274",
       "enriched": true
@@ -9093,7 +9093,7 @@
       "doi": "10.1016/j.annonc.2022.11.005",
       "url": "https://doi.org/10.1016/j.annonc.2022.11.005",
       "doi_source": "zotero",
-      "cited_by_count": 251,
+      "cited_by_count": 254,
       "is_oa": true,
       "oa_url": "https://www.annalsofoncology.org/article/S0923753422047354/pdf",
       "enriched": true
@@ -10597,7 +10597,7 @@
       "doi": "10.1016/s1470-2045(21)00589-1",
       "url": "https://doi.org/10.1016/s1470-2045(21)00589-1",
       "doi_source": "zotero",
-      "cited_by_count": 600,
+      "cited_by_count": 607,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1470204521005891/pdf",
       "enriched": true
@@ -11657,7 +11657,7 @@
       "doi": "10.1001/jamaoncol.2021.0848",
       "url": "https://doi.org/10.1001/jamaoncol.2021.0848",
       "doi_source": "zotero",
-      "cited_by_count": 226,
+      "cited_by_count": 230,
       "is_oa": true,
       "oa_url": "https://jamanetwork.com/journals/jamaoncology/articlepdf/2780033/jamaoncology_hall_2021_oi_210009_1624469496.87358.pdf",
       "enriched": true
@@ -12941,7 +12941,7 @@
       "doi": "10.1016/s1470-2045(20)30442-3",
       "url": "https://doi.org/10.1016/s1470-2045(20)30442-3",
       "doi_source": "zotero",
-      "cited_by_count": 634,
+      "cited_by_count": 635,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1470204520304423/pdf",
       "enriched": true
@@ -12996,7 +12996,7 @@
       "doi": "10.1038/s41416-020-0938-z",
       "url": "https://doi.org/10.1038/s41416-020-0938-z",
       "doi_source": "zotero",
-      "cited_by_count": 64,
+      "cited_by_count": 65,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41416-020-0938-z.pdf",
       "enriched": true
@@ -13067,7 +13067,7 @@
       "doi": "10.1136/bmj.m2377",
       "url": "https://doi.org/10.1136/bmj.m2377",
       "doi_source": "zotero",
-      "cited_by_count": 25,
+      "cited_by_count": 26,
       "is_oa": true,
       "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2020/05/06/2020.05.02.20086231.full.pdf",
       "enriched": true
@@ -15383,7 +15383,7 @@
       "doi": "10.3310/hta22320",
       "url": "https://doi.org/10.3310/hta22320",
       "doi_source": "zotero",
-      "cited_by_count": 44,
+      "cited_by_count": 45,
       "is_oa": true,
       "oa_url": "https://njl-admin.nihr.ac.uk/document/download/2014510",
       "enriched": true
@@ -15653,7 +15653,7 @@
       "doi": "10.1016/j.ejca.2017.07.054",
       "url": "https://doi.org/10.1016/j.ejca.2017.07.054",
       "doi_source": "zotero",
-      "cited_by_count": 43,
+      "cited_by_count": 44,
       "is_oa": true,
       "oa_url": "https://www.research.ed.ac.uk/files/41076027/AAM.pdf",
       "enriched": true
@@ -15941,7 +15941,7 @@
       "doi": "10.3310/hta21170",
       "url": "https://doi.org/10.3310/hta21170",
       "doi_source": "zotero",
-      "cited_by_count": 97,
+      "cited_by_count": 98,
       "is_oa": true,
       "oa_url": "https://njl-admin.nihr.ac.uk/document/download/2010350",
       "enriched": true
@@ -16566,7 +16566,7 @@
       "doi": "10.1056/nejmoa1514493",
       "url": "https://doi.org/10.1056/nejmoa1514493",
       "doi_source": "zotero",
-      "cited_by_count": 685,
+      "cited_by_count": 686,
       "is_oa": true,
       "oa_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1514493?articleTools=true",
       "enriched": true

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:58:01+00:00",
+  "generated_at": "2026-12-04T15:10:59+00:00",
   "default_since_year": 2015,
   "author_windows": {
     "Peter Hall": 2015,
@@ -22,8 +22,326 @@
     "Nick Fethers": 2025,
     "Iain Phillips": 2025
   },
-  "count": 0,
-  "candidates": [],
+  "count": 1,
+  "candidates": [
+    {
+      "doi": "10.1200/cci-26-00122",
+      "title": "Information Technology Barriers and Enablers to Prepare an Electronic Patient-Reported Outcome Measure Tool: A Multisite Qualitative Study in Nine European Oncology Settings",
+      "year": 2026,
+      "venue": "JCO Clinical Cancer Informatics",
+      "volume": "10",
+      "issue": "4",
+      "pages": "e2600122",
+      "cited_by_count": 0,
+      "authors": [
+        "Femke Van Landschoot",
+        "Anne‐Lore Scherrens",
+        "Luc Deliëns",
+        "Koen Pardon",
+        "Stein Kaasa",
+        "Barry J. A. Laird",
+        "Kathrin M. Cresswell",
+        "Tonje Lundeby",
+        "Marianne Jensen Hjermstad",
+        "Lorraine Warrington",
+        "Steven W.M. Olde Damink",
+        "Nicoleta Mitrea",
+        "Dag Ausen",
+        "Geana Paula Kurita",
+        "Andrès M.R. Cervantes",
+        "Augusto Tommaso Caraceni",
+        "An Jacobs",
+        "Kim Beernaert",
+        "Amaia Urrizola",
+        "Kristin S. Hustad",
+        "Lisa Heide Koteng",
+        "Elias David Lundereng",
+        "Eivind Storaas",
+        "Ragnhild Lund Schultz",
+        "Olav Dajani",
+        "Peder Heyderdahl Utne",
+        "Morena Shkodra",
+        "Adam Stuart Dowrick",
+        "Teresa Serra Cassano",
+        "Giacomo Massa",
+        "Marisol Huerta",
+        "Inés González‐Barrallo",
+        "Victoria Freitas",
+        "Camilla Charlotte Lykke",
+        "Per Sjøgren",
+        "Henrik Larsen",
+        "Nina Lindgaard Petersen",
+        "Rikke Louise Stenkjaer",
+        "Ulrik Lassen",
+        "Helle Pappot",
+        "Daniela Mosoiu",
+        "Oana Predoiu",
+        "Morten Andresen",
+        "Behrang Tavaddode",
+        "David Vingen",
+        "Cathy Payne",
+        "Judith de Vos‐Geelen",
+        "Anouk de Wilde",
+        "Julien Luyten",
+        "Nicola Jane Latino"
+      ],
+      "metadata_source": "crossref+openalex",
+      "matched_authors": [
+        "Marek Atter"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Femke",
+          "lastName": "Van Landschoot"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Anne-Lore",
+          "lastName": "Scherrens"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Luc",
+          "lastName": "Deliens"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Koen",
+          "lastName": "Pardon"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Stein",
+          "lastName": "Kaasa"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Marie",
+          "lastName": "Fallon"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kathrin",
+          "lastName": "Cresswell"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Tonje",
+          "lastName": "Lundeby"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Marianne",
+          "lastName": "Jensen Hjermstad"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Lorraine",
+          "lastName": "Warrington"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Steven W.M.",
+          "lastName": "Olde Damink"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Nicoleta",
+          "lastName": "Mitrea"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Dag",
+          "lastName": "Ausen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Geana Paula",
+          "lastName": "Kurita"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Andrés",
+          "lastName": "Cervantes"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Augusto",
+          "lastName": "Caraceni"
+        },
+        {
+          "creatorType": "author",
+          "name": "MyPath Consortium"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "An",
+          "lastName": "Jacobs"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kim",
+          "lastName": "Beernaert"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Amaia",
+          "lastName": "Urrizola"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kristin Solheim",
+          "lastName": "Hustad"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Lisa Heide",
+          "lastName": "Koteng"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Elias David",
+          "lastName": "Lundereng"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Eivind",
+          "lastName": "Storaas"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ragnhild Lund",
+          "lastName": "Schultz"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Olav",
+          "lastName": "Dajani"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Peder Heyderdahl",
+          "lastName": "Utne"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Morena",
+          "lastName": "Shkodra"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Adam Stuart",
+          "lastName": "Dowrick"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Teresa Serra",
+          "lastName": "Cassano"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Giacomo",
+          "lastName": "Massa"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Marisol",
+          "lastName": "Huerta"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ines",
+          "lastName": "Gonzalez-Barrallo"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Victoria",
+          "lastName": "Freitas"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Camilla Charlotte",
+          "lastName": "Lykke"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Per",
+          "lastName": "Sjøgren"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Henrik",
+          "lastName": "Larsen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Nina Lindgaard",
+          "lastName": "Petersen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Rikke Louise",
+          "lastName": "Stenkjaer"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ulrik",
+          "lastName": "Lassen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Helle",
+          "lastName": "Pappot"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Daniela",
+          "lastName": "Mosoiu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Oana",
+          "lastName": "Predoiu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Morten",
+          "lastName": "Andresen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Behrang",
+          "lastName": "Tavaddode"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "David",
+          "lastName": "Vingen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Cathy",
+          "lastName": "Payne"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Judith",
+          "lastName": "de Vos-Geelen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Anouk",
+          "lastName": "de Wilde"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Julien",
+          "lastName": "Luyten"
+        }
+      ]
+    }
+  ],
   "version_update_count": 0,
   "version_updates": [],
   "authors_with_no_works": [
@@ -176,10 +494,10 @@
     "Marek Atter": {
       "since_year": 2020,
       "works_by_identifier": {
-        "orcid": 8
+        "orcid": 9
       },
       "already_filed": 8,
-      "new_candidates": 0,
+      "new_candidates": 1,
       "version_updates": 0
     },
     "Elliot Erskine": {
