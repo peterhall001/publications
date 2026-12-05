@@ -83,6 +83,12 @@ All configuration is via GitHub Actions secrets, never in code:
 - `ZOTERO_REJECTED_COLLECTION_ID` = `5DCC26JV`
 - `OPENALEX_MAILTO`: an email address, for the OpenAlex polite pool. The audit
   also sends it to NCBI E-utilities as the contact address.
+- `OPENALEX_API_KEY`: a free OpenAlex key from
+  https://openalex.org/settings/api. Build and discovery send it as `api_key`
+  on OpenAlex requests. Without it, OpenAlex charges keyless requests to a
+  $0.10/day budget shared by everyone on the same IP address. GitHub runners
+  share IPs, so that budget is often spent before our run and the build fails
+  with a 429.
 - `NCBI_API_KEY` (optional): raises the E-utilities rate limit from 3 to 10
   requests per second for the audit. Create one under Account settings at
   https://account.ncbi.nlm.nih.gov/.
@@ -177,9 +183,11 @@ Each publication: `zotero_key`, `item_type`, `title`, `authors` (a list of
   the foot of `candidates_for_review.md`. A row of zeros means discovery is
   blind for that person.
 - A 429 from OpenAlex can mean a spent daily budget, not a rate limit. OpenAlex
-  meters access and says so in the 429 body. Discovery raises
-  `OpenAlexBudgetExhausted` and fails the run rather than backing off and
-  reporting nothing.
+  meters access and says so in the 429 body. Build and discovery both raise
+  `OpenAlexBudgetExhausted` and fail the run rather than backing off and
+  reporting nothing. If it happens, first check that the `OPENALEX_API_KEY`
+  secret is set; a keyless run shares its budget with other runner users.
+  Never log a full OpenAlex URL: it carries the key. Log the host only.
 - The PubMed audit uses broad author terms on purpose. Single initials pull in
   namesakes (a different L Ng, for example), but narrowing Peter Hall to
   `Hall PS` would lose more of his own papers than it saves. Triage the report

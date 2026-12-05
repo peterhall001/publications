@@ -58,6 +58,7 @@ REVIEW_COLL = os.environ.get("ZOTERO_REVIEW_COLLECTION_ID", "")
 REJECTED_COLL = os.environ.get("ZOTERO_REJECTED_COLLECTION_ID", "")
 API_KEY = os.environ.get("ZOTERO_API_KEY", "").strip()
 OPENALEX_MAILTO = os.environ.get("OPENALEX_MAILTO", "").strip()
+OPENALEX_API_KEY = os.environ.get("OPENALEX_API_KEY", "").strip()
 DEFAULT_SINCE_YEAR = int(os.environ.get("SINCE_YEAR", 2015))
 
 OPENALEX_BASE = "https://api.openalex.org"
@@ -118,8 +119,20 @@ def is_budget_exhausted(code, body):
     return "budget" in text or "prepaid" in text
 
 
+def with_openalex_key(url):
+    """Add the OpenAlex API key to an OpenAlex URL, if one is configured.
+
+    Without a key, OpenAlex charges requests to a small daily budget shared by
+    everyone on the runner's IP address, which is often already spent.
+    """
+    if not OPENALEX_API_KEY or not url.startswith(OPENALEX_BASE):
+        return url
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}api_key={urllib.parse.quote(OPENALEX_API_KEY)}"
+
+
 def get_json(url, retries=4):
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    req = urllib.request.Request(with_openalex_key(url), headers={"User-Agent": USER_AGENT})
     for attempt in range(retries):
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:

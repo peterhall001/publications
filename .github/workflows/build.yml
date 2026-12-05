@@ -23,6 +23,7 @@ jobs:
       ZOTERO_REJECTED_COLLECTION_ID: ${{ secrets.ZOTERO_REJECTED_COLLECTION_ID }}
       ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
       OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
     steps:
       - uses: actions/checkout@v5
 

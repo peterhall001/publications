@@ -12,6 +12,9 @@ Environment variables (set as GitHub Actions secrets / env):
   ZOTERO_COLLECTION_ID e.g. X3G67CXM           (the collection key)
   ZOTERO_API_KEY       optional for a public group; required if private
   OPENALEX_MAILTO      your email, for the OpenAlex polite pool
+  OPENALEX_API_KEY     optional but recommended; without it OpenAlex charges
+                       requests to a small daily budget shared by everyone on
+                       the runner's IP address, which is often already spent
 """
 
 import difflib
@@ -29,6 +32,7 @@ ZOTERO_GROUP_ID = os.environ.get("ZOTERO_GROUP_ID", "4536042")
 ZOTERO_COLLECTION_ID = os.environ.get("ZOTERO_COLLECTION_ID", "X3G67CXM")
 ZOTERO_API_KEY = os.environ.get("ZOTERO_API_KEY", "").strip()
 OPENALEX_MAILTO = os.environ.get("OPENALEX_MAILTO", "").strip()
+OPENALEX_API_KEY = os.environ.get("OPENALEX_API_KEY", "").strip()
 
 ZOTERO_BASE = "https://api.zotero.org"
 OPENALEX_BASE = "https://api.openalex.org"
@@ -39,18 +43,44 @@ TITLE_MATCH_THRESHOLD = 0.92   # min normalised-title similarity to accept
 TITLE_YEAR_TOLERANCE = 1       # allowed year gap when the Zotero item has a year
 
 
+class OpenAlexBudgetExhausted(RuntimeError):
+    """OpenAlex refused the request because the daily budget is spent.
+
+    Backoff cannot help with this, unlike an ordinary 429 rate limit.
+    """
+
+
+def with_openalex_key(url):
+    """Add the OpenAlex API key to an OpenAlex URL, if one is configured."""
+    if not OPENALEX_API_KEY or not url.startswith(OPENALEX_BASE):
+        return url
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}api_key={urllib.parse.quote(OPENALEX_API_KEY)}"
+
+
 def get_json(url, headers=None, retries=4):
-    req = urllib.request.Request(url, headers=headers or {})
+    req = urllib.request.Request(with_openalex_key(url), headers=headers or {})
     req.add_header("User-Agent", USER_AGENT)
+    host = urllib.parse.urlsplit(url).netloc  # log the host only, never the key
     for attempt in range(retries):
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
                 return json.loads(resp.read().decode("utf-8")), resp.headers
         except urllib.error.HTTPError as e:
+            body = ""
+            if e.code in (401, 403, 429):
+                try:
+                    body = e.read().decode("utf-8", "replace")
+                except Exception:
+                    body = ""
+            if e.code == 429 and ("budget" in body.lower() or "prepaid" in body.lower()):
+                raise OpenAlexBudgetExhausted(
+                    f"429 from {host}: {body.strip()[:300]}") from None
             if e.code in (429, 500, 502, 503) and attempt < retries - 1:
                 time.sleep(2 ** attempt * 2)  # 2, 4, 8 s
                 continue
-            raise
+            raise RuntimeError(
+                f"HTTP {e.code} from {host}: {body.strip()[:300]}") from None
 
 
 def fetch_zotero_collection_items():
