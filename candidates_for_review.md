@@ -2,11 +2,10 @@
 
 > **Warning: no works returned for Piyumanga Karunaratne, Sean Foley, Maxine de Araujo, Oliver Llewellyn, Laura Hewitt, Elliot Erskine, Nick Fethers.** Every configured identifier for these people returned nothing from OpenAlex. That usually means their OpenAlex author entity has no ORCID linked, not that they have not published. Check the authorships of a recent paper in OpenAlex and add an `openalex_id`.
 
-Generated 2026-12-05 18:23 UTC. 1 new this run, 0 possible version updates held back.
+Generated 2026-12-06 15:51 UTC. 0 new this run, 0 possible version updates held back.
 
 Windows scanned: Peter Hall from 2015, Mark Stares from 2020, Elizabeth Lemmon from 2015, Azadeh Abravan from 2026, Sam McInerney from 2025, Giovanni Tramonti from 2015, Piyumanga Karunaratne from 2020, Sean Foley from 2026, Colin McLean from 2021, Maxine de Araujo from 2023, Oliver Llewellyn from 2026, Laura Hewitt from 2026, Nicola Symmers from 2019, Lauren Ng from 2026, Maheva Vallet from 2019, Marek Atter from 2020, Elliot Erskine from 2025, Nick Fethers from 2025, Iain Phillips from 2025.
 
-- **2026** Persistent Myocardial Fibroblast Activation Following Anthracycline Chemotherapy: A Prospective Serial [68Ga]FAPI-46 PET/MR Study — _JACC: CardioOncology_ · [10.1016/j.jaccao.2026.11.010](https://doi.org/10.1016/j.jaccao.2026.11.010) · Peter Hall
 
 ## Per-author discovery
 
@@ -14,7 +13,7 @@ Works returned by OpenAlex for each identifier in the scan window. A zero agains
 
 | Author | From | Works per identifier | Already filed | New candidates | Version updates |
 |---|---|---|---|---|---|
-| Peter Hall | 2015 | orcid: 159 | 158 | 1 | 0 |
+| Peter Hall | 2015 | orcid: 159 | 159 | 0 | 0 |
 | Mark Stares | 2020 | orcid: 38 | 38 | 0 | 0 |
 | Elizabeth Lemmon | 2015 | orcid: 16 | 16 | 0 | 0 |
 | Azadeh Abravan | 2026 | orcid: 5 | 5 | 0 | 0 |

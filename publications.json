@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T18:22:43+00:00",
+  "generated_at": "2026-12-06T15:51:18+00:00",
   "source": {
     "zotero_group": "4536042",
     "zotero_collection": "X3G67CXM",
-    "zotero_library_version": "3709"
+    "zotero_library_version": "3714"
   },
-  "count": 209,
+  "count": 211,
   "doi_backfilled": 0,
   "publications": [
     {
@@ -621,7 +621,7 @@
       "doi_source": "zotero",
       "cited_by_count": 4,
       "is_oa": true,
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12611750/",
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/12611750",
       "enriched": true
     },
     {
@@ -1562,6 +1562,225 @@
       "enriched": true
     },
     {
+      "zotero_key": "84QMSDBE",
+      "item_type": "journalArticle",
+      "title": "Information Technology Barriers and Enablers to Prepare an Electronic Patient-Reported Outcome Measure Tool: A Multisite Qualitative Study in Nine European Oncology Settings",
+      "authors": [
+        {
+          "family": "Van Landschoot",
+          "given": "Femke"
+        },
+        {
+          "family": "Scherrens",
+          "given": "Anne-Lore"
+        },
+        {
+          "family": "Deliens",
+          "given": "Luc"
+        },
+        {
+          "family": "Pardon",
+          "given": "Koen"
+        },
+        {
+          "family": "Kaasa",
+          "given": "Stein"
+        },
+        {
+          "family": "Fallon",
+          "given": "Marie"
+        },
+        {
+          "family": "Cresswell",
+          "given": "Kathrin"
+        },
+        {
+          "family": "Lundeby",
+          "given": "Tonje"
+        },
+        {
+          "family": "Jensen Hjermstad",
+          "given": "Marianne"
+        },
+        {
+          "family": "Warrington",
+          "given": "Lorraine"
+        },
+        {
+          "family": "Olde Damink",
+          "given": "Steven W.M."
+        },
+        {
+          "family": "Mitrea",
+          "given": "Nicoleta"
+        },
+        {
+          "family": "Ausen",
+          "given": "Dag"
+        },
+        {
+          "family": "Kurita",
+          "given": "Geana Paula"
+        },
+        {
+          "family": "Cervantes",
+          "given": "Andrés"
+        },
+        {
+          "family": "Caraceni",
+          "given": "Augusto"
+        },
+        {
+          "family": "MyPath Consortium",
+          "given": ""
+        },
+        {
+          "family": "Jacobs",
+          "given": "An"
+        },
+        {
+          "family": "Beernaert",
+          "given": "Kim"
+        },
+        {
+          "family": "Urrizola",
+          "given": "Amaia"
+        },
+        {
+          "family": "Hustad",
+          "given": "Kristin Solheim"
+        },
+        {
+          "family": "Koteng",
+          "given": "Lisa Heide"
+        },
+        {
+          "family": "Lundereng",
+          "given": "Elias David"
+        },
+        {
+          "family": "Storaas",
+          "given": "Eivind"
+        },
+        {
+          "family": "Schultz",
+          "given": "Ragnhild Lund"
+        },
+        {
+          "family": "Dajani",
+          "given": "Olav"
+        },
+        {
+          "family": "Utne",
+          "given": "Peder Heyderdahl"
+        },
+        {
+          "family": "Shkodra",
+          "given": "Morena"
+        },
+        {
+          "family": "Dowrick",
+          "given": "Adam Stuart"
+        },
+        {
+          "family": "Cassano",
+          "given": "Teresa Serra"
+        },
+        {
+          "family": "Massa",
+          "given": "Giacomo"
+        },
+        {
+          "family": "Huerta",
+          "given": "Marisol"
+        },
+        {
+          "family": "Gonzalez-Barrallo",
+          "given": "Ines"
+        },
+        {
+          "family": "Freitas",
+          "given": "Victoria"
+        },
+        {
+          "family": "Lykke",
+          "given": "Camilla Charlotte"
+        },
+        {
+          "family": "Sjøgren",
+          "given": "Per"
+        },
+        {
+          "family": "Larsen",
+          "given": "Henrik"
+        },
+        {
+          "family": "Petersen",
+          "given": "Nina Lindgaard"
+        },
+        {
+          "family": "Stenkjaer",
+          "given": "Rikke Louise"
+        },
+        {
+          "family": "Lassen",
+          "given": "Ulrik"
+        },
+        {
+          "family": "Pappot",
+          "given": "Helle"
+        },
+        {
+          "family": "Mosoiu",
+          "given": "Daniela"
+        },
+        {
+          "family": "Predoiu",
+          "given": "Oana"
+        },
+        {
+          "family": "Andresen",
+          "given": "Morten"
+        },
+        {
+          "family": "Tavaddode",
+          "given": "Behrang"
+        },
+        {
+          "family": "Vingen",
+          "given": "David"
+        },
+        {
+          "family": "Payne",
+          "given": "Cathy"
+        },
+        {
+          "family": "de Vos-Geelen",
+          "given": "Judith"
+        },
+        {
+          "family": "de Wilde",
+          "given": "Anouk"
+        },
+        {
+          "family": "Luyten",
+          "given": "Julien"
+        }
+      ],
+      "year": "2026",
+      "venue": "JCO Clinical Cancer Informatics",
+      "volume": "10",
+      "issue": "4",
+      "pages": "e2600122",
+      "doi": "10.1200/cci-26-00122",
+      "url": "https://doi.org/10.1200/cci-26-00122",
+      "doi_source": "zotero",
+      "cited_by_count": 0,
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1200/cci-26-00122",
+      "enriched": true
+    },
+    {
       "zotero_key": "6FAUC7UK",
       "item_type": "journalArticle",
       "title": "Intravenous lidocaine for gastrointestinal recovery after colorectal surgery: the ALLEGRO placebo-controlled randomised trial and cost-effectiveness analysis",
@@ -2310,6 +2529,133 @@
       "cited_by_count": 0,
       "is_oa": true,
       "oa_url": "https://academic.oup.com/eurpub/article-pdf/36/6/ckag198/72866683/ckag198.pdf",
+      "enriched": true
+    },
+    {
+      "zotero_key": "64CUEQJ6",
+      "item_type": "journalArticle",
+      "title": "Persistent Myocardial Fibroblast Activation Following Anthracycline Chemotherapy: A Prospective Serial [68Ga]FAPI-46 PET/MR Study",
+      "authors": [
+        {
+          "family": "Loganath",
+          "given": "Krithika"
+        },
+        {
+          "family": "Ramtoola",
+          "given": "Tariq"
+        },
+        {
+          "family": "Levra",
+          "given": "Alessandro Giaj"
+        },
+        {
+          "family": "Jordan",
+          "given": "Alex J."
+        },
+        {
+          "family": "Mahendran",
+          "given": "Menaka"
+        },
+        {
+          "family": "Balmforth",
+          "given": "Craig"
+        },
+        {
+          "family": "Morgan",
+          "given": "Aidan"
+        },
+        {
+          "family": "Barton",
+          "given": "Anna"
+        },
+        {
+          "family": "Whittington",
+          "given": "Beth"
+        },
+        {
+          "family": "Clark",
+          "given": "Laura"
+        },
+        {
+          "family": "Joshi",
+          "given": "Shruti S."
+        },
+        {
+          "family": "White",
+          "given": "Audrey"
+        },
+        {
+          "family": "Costello",
+          "given": "Hannah"
+        },
+        {
+          "family": "Clark",
+          "given": "Tim"
+        },
+        {
+          "family": "Rooney",
+          "given": "Michelle"
+        },
+        {
+          "family": "Waight",
+          "given": "Clint"
+        },
+        {
+          "family": "Van Beek",
+          "given": "Edwin J.R."
+        },
+        {
+          "family": "Gibson",
+          "given": "Katie"
+        },
+        {
+          "family": "Hall",
+          "given": "Peter"
+        },
+        {
+          "family": "Oikonomidou",
+          "given": "Olga"
+        },
+        {
+          "family": "Slomka",
+          "given": "Piotr J."
+        },
+        {
+          "family": "Craig",
+          "given": "Neil J."
+        },
+        {
+          "family": "Williams",
+          "given": "Michelle C."
+        },
+        {
+          "family": "Henriksen",
+          "given": "Peter A."
+        },
+        {
+          "family": "Newby",
+          "given": "David E."
+        },
+        {
+          "family": "Lang",
+          "given": "Ninian N."
+        },
+        {
+          "family": "Dweck",
+          "given": "Marc R."
+        }
+      ],
+      "year": "2026",
+      "venue": "JACC: CardioOncology",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1016/j.jaccao.2026.11.010",
+      "url": "https://doi.org/10.1016/j.jaccao.2026.11.010",
+      "doi_source": "zotero",
+      "cited_by_count": 0,
+      "is_oa": true,
+      "oa_url": "https://www.jacc.org/doi/pdf/10.1016/j.jaccao.2026.11.010?download=true",
       "enriched": true
     },
     {
@@ -4653,7 +4999,7 @@
       "doi": "10.1001/jama.2024.23898",
       "url": "https://doi.org/10.1001/jama.2024.23898",
       "doi_source": "zotero",
-      "cited_by_count": 55,
+      "cited_by_count": 56,
       "is_oa": true,
       "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11603374/bin/jama-e2423898-s001.pdf",
       "enriched": true
@@ -6615,7 +6961,7 @@
       "doi": "10.1136/bmjspcare-2020-002708",
       "url": "https://doi.org/10.1136/bmjspcare-2020-002708",
       "doi_source": "zotero",
-      "cited_by_count": 48,
+      "cited_by_count": 49,
       "is_oa": true,
       "oa_url": "https://spcare.bmj.com/content/bmjspcare/early/2021/02/11/bmjspcare-2020-002708.full.pdf",
       "enriched": true
@@ -6656,7 +7002,7 @@
       "doi_source": "zotero",
       "cited_by_count": 4,
       "is_oa": true,
-      "oa_url": "https://doi.org/10.3310/aptu2400",
+      "oa_url": "https://njl-admin.nihr.ac.uk/document/download/2045750",
       "enriched": true
     },
     {
@@ -8353,7 +8699,7 @@
       "doi": "10.1016/j.esmoop.2022.100642",
       "url": "https://doi.org/10.1016/j.esmoop.2022.100642",
       "doi_source": "zotero",
-      "cited_by_count": 10,
+      "cited_by_count": 11,
       "is_oa": true,
       "oa_url": "https://www.esmoopen.com/article/S2059702922002769/pdf",
       "enriched": true
@@ -8689,7 +9035,7 @@
       "doi": "10.1161/circulationaha.123.064274",
       "url": "https://doi.org/10.1161/circulationaha.123.064274",
       "doi_source": "zotero",
-      "cited_by_count": 122,
+      "cited_by_count": 124,
       "is_oa": true,
       "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.123.064274",
       "enriched": true
@@ -11876,7 +12222,7 @@
       "doi": "10.1158/2159-8290.cd-20-1647",
       "url": "https://doi.org/10.1158/2159-8290.cd-20-1647",
       "doi_source": "zotero",
-      "cited_by_count": 199,
+      "cited_by_count": 200,
       "is_oa": true,
       "oa_url": "https://aacrjournals.org/cancerdiscovery/article-pdf/11/11/2796/3201919/2796.pdf",
       "enriched": true
@@ -12722,7 +13068,7 @@
       "doi": "10.1200/jco.19.00368",
       "url": "https://doi.org/10.1200/jco.19.00368",
       "doi_source": "zotero",
-      "cited_by_count": 443,
+      "cited_by_count": 444,
       "is_oa": true,
       "oa_url": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.19.00368",
       "enriched": true
@@ -12941,7 +13287,7 @@
       "doi": "10.1016/s1470-2045(20)30442-3",
       "url": "https://doi.org/10.1016/s1470-2045(20)30442-3",
       "doi_source": "zotero",
-      "cited_by_count": 635,
+      "cited_by_count": 636,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1470204520304423/pdf",
       "enriched": true
@@ -15195,7 +15541,7 @@
       "doi": "10.1302/0301-620x.100b7.bjj-2017-1388.r2",
       "url": "https://doi.org/10.1302/0301-620x.100b7.bjj-2017-1388.r2",
       "doi_source": "zotero",
-      "cited_by_count": 54,
+      "cited_by_count": 53,
       "is_oa": true,
       "oa_url": "https://www.research.ed.ac.uk/en/publications/1ed6af96-efda-457b-addd-589aeecf7b82",
       "enriched": true
@@ -15520,7 +15866,7 @@
       "doi": "10.1038/bjc.2016.442",
       "url": "https://doi.org/10.1038/bjc.2016.442",
       "doi_source": "zotero",
-      "cited_by_count": 49,
+      "cited_by_count": 48,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/bjc2016442.pdf",
       "enriched": true
@@ -16086,7 +16432,7 @@
       "doi": "10.1016/j.jval.2017.04.021",
       "url": "https://doi.org/10.1016/j.jval.2017.04.021",
       "doi_source": "zotero",
-      "cited_by_count": 57,
+      "cited_by_count": 58,
       "is_oa": true,
       "oa_url": "https://doi.org/10.1016/j.jval.2017.04.021",
       "enriched": true
@@ -16271,7 +16617,7 @@
       "doi": "10.1093/jnci/djw050",
       "url": "https://doi.org/10.1093/jnci/djw050",
       "doi_source": "zotero",
-      "cited_by_count": 230,
+      "cited_by_count": 231,
       "is_oa": true,
       "oa_url": "https://academic.oup.com/jnci/article-pdf/108/9/djw050/24366498/djw050.pdf",
       "enriched": true
@@ -16475,7 +16821,7 @@
       "doi": "10.3310/hta20100",
       "url": "https://doi.org/10.3310/hta20100",
       "doi_source": "zotero",
-      "cited_by_count": 85,
+      "cited_by_count": 86,
       "is_oa": true,
       "oa_url": "https://njl-admin.nihr.ac.uk/document/download/2003391",
       "enriched": true
@@ -16617,7 +16963,7 @@
       "doi": "10.1002/pon.3877",
       "url": "https://doi.org/10.1002/pon.3877",
       "doi_source": "zotero",
-      "cited_by_count": 42,
+      "cited_by_count": 43,
       "is_oa": true,
       "oa_url": "https://www.research.ed.ac.uk/files/20002542/Economic_burden_June2015.pdf",
       "enriched": true

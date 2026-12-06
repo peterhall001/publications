@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:23:04+00:00",
+  "generated_at": "2026-12-06T15:51:36+00:00",
   "default_since_year": 2015,
   "author_windows": {
     "Peter Hall": 2015,
@@ -22,189 +22,8 @@
     "Nick Fethers": 2025,
     "Iain Phillips": 2025
   },
-  "count": 1,
-  "candidates": [
-    {
-      "doi": "10.1016/j.jaccao.2026.11.010",
-      "title": "Persistent Myocardial Fibroblast Activation Following Anthracycline Chemotherapy: A Prospective Serial [68Ga]FAPI-46 PET/MR Study",
-      "year": 2026,
-      "venue": "JACC: CardioOncology",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "cited_by_count": 0,
-      "authors": [
-        "Krithika Loganath",
-        "Tariq Ramtoola",
-        "Alessandro Giaj Levra",
-        "A J Jordan",
-        "Menaka Mahendran",
-        "Craig Balmforth",
-        "Aidan Morgan",
-        "Anna Kate Barton",
-        "Beth Whittington",
-        "Laura Clark",
-        "Shruti Shree Joshi",
-        "Audrey C. White",
-        "Hannah M. Costello",
-        "Tim Clark",
-        "Michelle Rooney",
-        "Clint Waight",
-        "Edwin JR van Beek",
-        "Katie Gibson",
-        "Peter Hall",
-        "Olga Oikonomidou",
-        "Piotr J. Slomka",
-        "Neil J. Craig",
-        "Michelle Claire Williams",
-        "Peter A. Henriksen",
-        "David Ernest Newby",
-        "Ninian N. Lang",
-        "Marc Richard Dweck"
-      ],
-      "metadata_source": "crossref+openalex",
-      "matched_authors": [
-        "Peter Hall"
-      ],
-      "creators": [
-        {
-          "creatorType": "author",
-          "firstName": "Krithika",
-          "lastName": "Loganath"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Tariq",
-          "lastName": "Ramtoola"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Alessandro Giaj",
-          "lastName": "Levra"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Alex J.",
-          "lastName": "Jordan"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Menaka",
-          "lastName": "Mahendran"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Craig",
-          "lastName": "Balmforth"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Aidan",
-          "lastName": "Morgan"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Anna",
-          "lastName": "Barton"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Beth",
-          "lastName": "Whittington"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Laura",
-          "lastName": "Clark"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Shruti S.",
-          "lastName": "Joshi"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Audrey",
-          "lastName": "White"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Hannah",
-          "lastName": "Costello"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Tim",
-          "lastName": "Clark"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Michelle",
-          "lastName": "Rooney"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Clint",
-          "lastName": "Waight"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Edwin J.R.",
-          "lastName": "Van Beek"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Katie",
-          "lastName": "Gibson"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Peter",
-          "lastName": "Hall"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Olga",
-          "lastName": "Oikonomidou"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Piotr J.",
-          "lastName": "Slomka"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Neil J.",
-          "lastName": "Craig"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Michelle C.",
-          "lastName": "Williams"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Peter A.",
-          "lastName": "Henriksen"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "David E.",
-          "lastName": "Newby"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Ninian N.",
-          "lastName": "Lang"
-        },
-        {
-          "creatorType": "author",
-          "firstName": "Marc R.",
-          "lastName": "Dweck"
-        }
-      ]
-    }
-  ],
+  "count": 0,
+  "candidates": [],
   "version_update_count": 0,
   "version_updates": [],
   "authors_with_no_works": [
@@ -222,8 +41,8 @@
       "works_by_identifier": {
         "orcid": 159
       },
-      "already_filed": 158,
-      "new_candidates": 1,
+      "already_filed": 159,
+      "new_candidates": 0,
       "version_updates": 0
     },
     "Mark Stares": {
