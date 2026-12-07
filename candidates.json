@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:51:36+00:00",
+  "generated_at": "2026-12-07T20:00:08+00:00",
   "default_since_year": 2015,
   "author_windows": {
     "Peter Hall": 2015,
@@ -203,10 +203,10 @@
     "Iain Phillips": {
       "since_year": 2025,
       "works_by_identifier": {
-        "orcid": 18,
-        "openalex_id:A5055439029": 18
+        "orcid": 17,
+        "openalex_id:A5055439029": 17
       },
-      "already_filed": 18,
+      "already_filed": 17,
       "new_candidates": 0,
       "version_updates": 0
     }
