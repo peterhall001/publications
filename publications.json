@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T23:15:15+00:00",
+  "generated_at": "2026-12-11T23:47:43+00:00",
   "source": {
     "zotero_group": "4536042",
     "zotero_collection": "X3G67CXM",
@@ -4222,7 +4222,7 @@
       "doi": "10.1016/j.jaccao.2025.06.003",
       "url": "https://doi.org/10.1016/j.jaccao.2025.06.003",
       "doi_source": "zotero",
-      "cited_by_count": 14,
+      "cited_by_count": 15,
       "is_oa": true,
       "oa_url": "https://www.jacc.org/doi/pdf/10.1016/j.jaccao.2025.06.003?download=true",
       "enriched": true
@@ -4541,7 +4541,7 @@
       "doi": "10.1186/s13058-025-02012-x",
       "url": "https://doi.org/10.1186/s13058-025-02012-x",
       "doi_source": "zotero",
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "is_oa": true,
       "oa_url": "https://breast-cancer-research.biomedcentral.com/counter/pdf/10.1186/s13058-025-02012-x",
       "enriched": true
@@ -6788,7 +6788,7 @@
       "doi": "10.1136/spcare-2022-003996",
       "url": "https://doi.org/10.1136/spcare-2022-003996",
       "doi_source": "zotero",
-      "cited_by_count": 12,
+      "cited_by_count": 11,
       "is_oa": true,
       "oa_url": "https://spcare.bmj.com/content/bmjspcare/early/2022/11/22/spcare-2022-003996.full.pdf",
       "enriched": true
@@ -7487,7 +7487,7 @@
       "doi": "10.1136/bmjopen-2023-076798",
       "url": "https://doi.org/10.1136/bmjopen-2023-076798",
       "doi_source": "zotero",
-      "cited_by_count": 13,
+      "cited_by_count": 14,
       "is_oa": true,
       "oa_url": "https://bmjopen.bmj.com/content/bmjopen/14/4/e076798.full.pdf",
       "enriched": true
@@ -7706,7 +7706,7 @@
       "doi": "10.1038/s41591-024-03261-7",
       "url": "https://doi.org/10.1038/s41591-024-03261-7",
       "doi_source": "zotero",
-      "cited_by_count": 307,
+      "cited_by_count": 311,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41591-024-03261-7.pdf",
       "enriched": true
@@ -8291,7 +8291,7 @@
       "doi": "10.1007/s11606-023-08405-y",
       "url": "https://doi.org/10.1007/s11606-023-08405-y",
       "doi_source": "zotero",
-      "cited_by_count": 39,
+      "cited_by_count": 40,
       "is_oa": true,
       "oa_url": "https://link.springer.com/content/pdf/10.1007/s11606-023-08405-y.pdf",
       "enriched": true
@@ -8612,7 +8612,7 @@
       "doi": "10.3390/cancers15092591",
       "url": "https://doi.org/10.3390/cancers15092591",
       "doi_source": "zotero",
-      "cited_by_count": 5,
+      "cited_by_count": 4,
       "is_oa": true,
       "oa_url": "https://www.mdpi.com/2072-6694/15/9/2591/pdf?version=1683087052",
       "enriched": true
@@ -9968,7 +9968,7 @@
       "doi_source": "zotero",
       "cited_by_count": 23,
       "is_oa": true,
-      "oa_url": "https://doi.org/10.1080/13696998.2022.2066399",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/13696998.2022.2066399",
       "enriched": true
     },
     {
@@ -10273,7 +10273,7 @@
       "doi": "10.1016/j.vaccine.2021.11.017",
       "url": "https://doi.org/10.1016/j.vaccine.2021.11.017",
       "doi_source": "zotero",
-      "cited_by_count": 3,
+      "cited_by_count": 2,
       "is_oa": true,
       "oa_url": "http://hdl.handle.net/10072/411254",
       "enriched": true
@@ -10316,7 +10316,7 @@
       "doi": "10.1038/s41416-022-01828-0",
       "url": "https://doi.org/10.1038/s41416-022-01828-0",
       "doi_source": "zotero",
-      "cited_by_count": 32,
+      "cited_by_count": 31,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41416-022-01828-0.pdf",
       "enriched": true
@@ -10943,7 +10943,7 @@
       "doi": "10.1016/s1470-2045(21)00589-1",
       "url": "https://doi.org/10.1016/s1470-2045(21)00589-1",
       "doi_source": "zotero",
-      "cited_by_count": 604,
+      "cited_by_count": 605,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1470204521005891/pdf",
       "enriched": true
@@ -12003,7 +12003,7 @@
       "doi": "10.1001/jamaoncol.2021.0848",
       "url": "https://doi.org/10.1001/jamaoncol.2021.0848",
       "doi_source": "zotero",
-      "cited_by_count": 220,
+      "cited_by_count": 221,
       "is_oa": true,
       "oa_url": "https://jamanetwork.com/journals/jamaoncology/articlepdf/2780033/jamaoncology_hall_2021_oi_210009_1624469496.87358.pdf",
       "enriched": true
@@ -12529,7 +12529,7 @@
       "doi": "10.1007/s40273-020-00983-7",
       "url": "https://doi.org/10.1007/s40273-020-00983-7",
       "doi_source": "zotero",
-      "cited_by_count": 6,
+      "cited_by_count": 5,
       "is_oa": true,
       "oa_url": "https://link.springer.com/content/pdf/10.1007/s40273-020-00983-7.pdf",
       "enriched": true
@@ -12831,7 +12831,7 @@
       "doi": "10.1038/s41416-021-01262-8",
       "url": "https://doi.org/10.1038/s41416-021-01262-8",
       "doi_source": "zotero",
-      "cited_by_count": 38,
+      "cited_by_count": 39,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41416-021-01262-8.pdf",
       "enriched": true
@@ -13287,7 +13287,7 @@
       "doi": "10.1016/s1470-2045(20)30442-3",
       "url": "https://doi.org/10.1016/s1470-2045(20)30442-3",
       "doi_source": "zotero",
-      "cited_by_count": 618,
+      "cited_by_count": 616,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1470204520304423/pdf",
       "enriched": true
@@ -13911,7 +13911,7 @@
       "doi": "10.1016/j.clon.2020.01.029",
       "url": "https://doi.org/10.1016/j.clon.2020.01.029",
       "doi_source": "zotero",
-      "cited_by_count": 12,
+      "cited_by_count": 11,
       "is_oa": true,
       "oa_url": "https://www.clinicaloncologyonline.net/article/S0936655520300376/pdf",
       "enriched": true
@@ -13993,7 +13993,7 @@
       "doi": "10.31389/jltc.23",
       "url": "https://doi.org/10.31389/jltc.23",
       "doi_source": "zotero",
-      "cited_by_count": 30,
+      "cited_by_count": 61,
       "is_oa": true,
       "oa_url": "https://journal.ilpnetwork.org/articles/10.31389/jltc.23/galley/49/download/",
       "enriched": true
@@ -14212,7 +14212,7 @@
       "doi": "10.1016/s0140-6736(19)30650-6",
       "url": "https://doi.org/10.1016/s0140-6736(19)30650-6",
       "doi_source": "zotero",
-      "cited_by_count": 320,
+      "cited_by_count": 319,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S0140673619306506/pdf",
       "enriched": true
@@ -14953,7 +14953,7 @@
       "doi": "10.1016/j.jclinepi.2018.10.004",
       "url": "https://doi.org/10.1016/j.jclinepi.2018.10.004",
       "doi_source": "zotero",
-      "cited_by_count": 91,
+      "cited_by_count": 90,
       "is_oa": true,
       "oa_url": "https://www.jclinepi.com/article/S0895435618306280/pdf",
       "enriched": true
@@ -15036,7 +15036,7 @@
       "doi": "10.1016/s2468-2667(19)30185-9",
       "url": "https://doi.org/10.1016/s2468-2667(19)30185-9",
       "doi_source": "zotero",
-      "cited_by_count": 60,
+      "cited_by_count": 59,
       "is_oa": true,
       "oa_url": "https://doi.org/10.1016/s2468-2667(19)30185-9",
       "enriched": true
@@ -15787,10 +15787,10 @@
       "doi": "10.17185/duepublico/70972",
       "url": "https://doi.org/10.17185/duepublico/70972",
       "doi_source": "zotero",
-      "cited_by_count": 28,
-      "is_oa": true,
-      "oa_url": "https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00070931/CINCH_Series_2018_02.pdf",
-      "enriched": true
+      "cited_by_count": null,
+      "is_oa": false,
+      "oa_url": null,
+      "enriched": false
     },
     {
       "zotero_key": "QSDIKTVZ",
@@ -15866,7 +15866,7 @@
       "doi": "10.1038/bjc.2016.442",
       "url": "https://doi.org/10.1038/bjc.2016.442",
       "doi_source": "zotero",
-      "cited_by_count": 47,
+      "cited_by_count": 46,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/bjc2016442.pdf",
       "enriched": true
@@ -16208,7 +16208,7 @@
       "doi": "10.2217/imt-2016-0150",
       "url": "https://doi.org/10.2217/imt-2016-0150",
       "doi_source": "zotero",
-      "cited_by_count": 206,
+      "cited_by_count": 204,
       "is_oa": true,
       "oa_url": "http://hdl.handle.net/10400.1/13131",
       "enriched": true
@@ -16310,7 +16310,7 @@
       "doi": "10.1016/j.ejca.2017.04.003",
       "url": "https://doi.org/10.1016/j.ejca.2017.04.003",
       "doi_source": "zotero",
-      "cited_by_count": 20,
+      "cited_by_count": 21,
       "is_oa": false,
       "oa_url": null,
       "enriched": true
@@ -16432,7 +16432,7 @@
       "doi": "10.1016/j.jval.2017.04.021",
       "url": "https://doi.org/10.1016/j.jval.2017.04.021",
       "doi_source": "zotero",
-      "cited_by_count": 55,
+      "cited_by_count": 54,
       "is_oa": true,
       "oa_url": "https://doi.org/10.1016/j.jval.2017.04.021",
       "enriched": true
@@ -16734,7 +16734,7 @@
       "doi": "10.1186/s40560-016-0178-8",
       "url": "https://doi.org/10.1186/s40560-016-0178-8",
       "doi_source": "zotero",
-      "cited_by_count": 72,
+      "cited_by_count": 71,
       "is_oa": true,
       "oa_url": "https://jintensivecare.biomedcentral.com/track/pdf/10.1186/s40560-016-0178-8",
       "enriched": true
@@ -16963,7 +16963,7 @@
       "doi": "10.1002/pon.3877",
       "url": "https://doi.org/10.1002/pon.3877",
       "doi_source": "zotero",
-      "cited_by_count": 44,
+      "cited_by_count": 45,
       "is_oa": true,
       "oa_url": "https://www.research.ed.ac.uk/files/20002542/Economic_burden_June2015.pdf",
       "enriched": true

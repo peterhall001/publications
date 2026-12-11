@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:15:35+00:00",
+  "generated_at": "2026-12-11T23:48:03+00:00",
   "default_since_year": 2015,
   "author_windows": {
     "Peter Hall": 2015,
@@ -48,18 +48,18 @@
     "Mark Stares": {
       "since_year": 2020,
       "works_by_identifier": {
-        "orcid": 38
+        "orcid": 37
       },
-      "already_filed": 38,
+      "already_filed": 37,
       "new_candidates": 0,
       "version_updates": 0
     },
     "Elizabeth Lemmon": {
       "since_year": 2015,
       "works_by_identifier": {
-        "orcid": 16
+        "orcid": 14
       },
-      "already_filed": 16,
+      "already_filed": 14,
       "new_candidates": 0,
       "version_updates": 0
     },
@@ -85,10 +85,10 @@
     "Giovanni Tramonti": {
       "since_year": 2015,
       "works_by_identifier": {
-        "orcid": 7,
-        "openalex_id:A5019431269": 7
+        "orcid": 6,
+        "openalex_id:A5019431269": 6
       },
-      "already_filed": 7,
+      "already_filed": 6,
       "new_candidates": 0,
       "version_updates": 0
     },
