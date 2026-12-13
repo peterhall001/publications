@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T22:32:52+00:00",
+  "generated_at": "2026-12-13T22:00:59+00:00",
   "source": {
     "zotero_group": "4536042",
     "zotero_collection": "X3G67CXM",
@@ -3800,7 +3800,7 @@
       "doi_source": "zotero",
       "cited_by_count": 2,
       "is_oa": true,
-      "oa_url": "https://www.research.ed.ac.uk/en/publications/1ab2ec88-5e16-4b78-b774-b032b8a7c1eb",
+      "oa_url": "https://www.pure.ed.ac.uk/ws/files/687258895/Qualitative_paper_-_final_clean.pdf",
       "enriched": true
     },
     {
@@ -4451,7 +4451,7 @@
       "doi": "10.1007/s10549-024-07506-4",
       "url": "https://doi.org/10.1007/s10549-024-07506-4",
       "doi_source": "zotero",
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "is_oa": true,
       "oa_url": "https://link.springer.com/content/pdf/10.1007/s10549-024-07506-4.pdf",
       "enriched": true
@@ -4737,7 +4737,7 @@
       "doi_source": "zotero",
       "cited_by_count": 5,
       "is_oa": true,
-      "oa_url": "https://doi.org/10.1016/j.clnesp.2025.03.007",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2405457725000981/pdf",
       "enriched": true
     },
     {
@@ -4826,9 +4826,9 @@
       "doi": "10.1136/spcare-2024-004869",
       "url": "https://doi.org/10.1136/spcare-2024-004869",
       "doi_source": "zotero",
-      "cited_by_count": 10,
+      "cited_by_count": 11,
       "is_oa": true,
-      "oa_url": "https://www.research.ed.ac.uk/en/publications/da212012-7504-421b-9932-6c7dcc1452f7",
+      "oa_url": "https://www.pure.ed.ac.uk/ws/files/420143191/bmj_pall_care_submitted_Iain_Phillips.pdf",
       "enriched": true
     },
     {
@@ -7706,7 +7706,7 @@
       "doi": "10.1038/s41591-024-03261-7",
       "url": "https://doi.org/10.1038/s41591-024-03261-7",
       "doi_source": "zotero",
-      "cited_by_count": 317,
+      "cited_by_count": 318,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41591-024-03261-7.pdf",
       "enriched": true
@@ -8137,7 +8137,7 @@
       "doi": "10.1136/spcare-2023-004349",
       "url": "https://doi.org/10.1136/spcare-2023-004349",
       "doi_source": "zotero",
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "is_oa": false,
       "oa_url": null,
       "enriched": true
@@ -8248,7 +8248,7 @@
       "doi": "10.1016/j.annonc.2023.10.001",
       "url": "https://doi.org/10.1016/j.annonc.2023.10.001",
       "doi_source": "zotero",
-      "cited_by_count": 298,
+      "cited_by_count": 299,
       "is_oa": true,
       "oa_url": "https://www.annalsofoncology.org/article/S0923753423040188/pdf",
       "enriched": true
@@ -10943,7 +10943,7 @@
       "doi": "10.1016/s1470-2045(21)00589-1",
       "url": "https://doi.org/10.1016/s1470-2045(21)00589-1",
       "doi_source": "zotero",
-      "cited_by_count": 605,
+      "cited_by_count": 606,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1470204521005891/pdf",
       "enriched": true
@@ -13068,7 +13068,7 @@
       "doi": "10.1200/jco.19.00368",
       "url": "https://doi.org/10.1200/jco.19.00368",
       "doi_source": "zotero",
-      "cited_by_count": 431,
+      "cited_by_count": 432,
       "is_oa": true,
       "oa_url": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.19.00368",
       "enriched": true
@@ -13287,7 +13287,7 @@
       "doi": "10.1016/s1470-2045(20)30442-3",
       "url": "https://doi.org/10.1016/s1470-2045(20)30442-3",
       "doi_source": "zotero",
-      "cited_by_count": 619,
+      "cited_by_count": 620,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1470204520304423/pdf",
       "enriched": true
@@ -14212,7 +14212,7 @@
       "doi": "10.1016/s0140-6736(19)30650-6",
       "url": "https://doi.org/10.1016/s0140-6736(19)30650-6",
       "doi_source": "zotero",
-      "cited_by_count": 319,
+      "cited_by_count": 321,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S0140673619306506/pdf",
       "enriched": true
@@ -14566,7 +14566,7 @@
       "doi_source": "zotero",
       "cited_by_count": 8,
       "is_oa": true,
-      "oa_url": "https://hdl.handle.net/20.500.11820/6c875ae1-32cc-422a-b4dd-c55c163b99b6",
+      "oa_url": "https://www.pure.ed.ac.uk/ws/files/79794357/Peter_JCE_2019_AAM.pdf",
       "enriched": true
     },
     {
@@ -15433,7 +15433,7 @@
       "doi_source": "zotero",
       "cited_by_count": 11,
       "is_oa": true,
-      "oa_url": "https://linkinghub.elsevier.com/retrieve/pii/S2405803318301729",
+      "oa_url": "https://www.pure.ed.ac.uk/ws/files/74771081/Flaum_Manuscript_Editor_Notes_150718_approved.pdf",
       "enriched": true
     },
     {
@@ -15492,7 +15492,7 @@
       "doi_source": "zotero",
       "cited_by_count": 64,
       "is_oa": true,
-      "oa_url": "https://www.research.ed.ac.uk/files/74745820/P_Hall_paper.pdf",
+      "oa_url": "https://www.pure.ed.ac.uk/ws/files/74745820/P_Hall_paper.pdf",
       "enriched": true
     },
     {
@@ -15543,7 +15543,7 @@
       "doi_source": "zotero",
       "cited_by_count": 53,
       "is_oa": true,
-      "oa_url": "https://www.research.ed.ac.uk/en/publications/1ed6af96-efda-457b-addd-589aeecf7b82",
+      "oa_url": "https://www.pure.ed.ac.uk/ws/files/59157306/Binder1.pdf",
       "enriched": true
     },
     {
@@ -16912,7 +16912,7 @@
       "doi": "10.1056/nejmoa1514493",
       "url": "https://doi.org/10.1056/nejmoa1514493",
       "doi_source": "zotero",
-      "cited_by_count": 662,
+      "cited_by_count": 663,
       "is_oa": true,
       "oa_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1514493?articleTools=true",
       "enriched": true
