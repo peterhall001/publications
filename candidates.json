@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:36:04+00:00",
+  "generated_at": "2026-12-18T13:08:30+00:00",
   "default_since_year": 2015,
   "author_windows": {
     "Peter Hall": 2015,
@@ -24,8 +24,41 @@
   },
   "count": 0,
   "candidates": [],
-  "version_update_count": 0,
-  "version_updates": [],
+  "version_update_count": 2,
+  "version_updates": [
+    {
+      "doi": "10.1016/j.jcpo.2026.100867",
+      "title": "UNDERSTANDING RETENTION IN RADIATION ONCOLOGY: QUALITATIVE FINDINGS FROM THE RETENTION SURVEY BY THE ESTRO EARLY CAREER COMMITTEE",
+      "year": 2026,
+      "venue": "Journal of Cancer Policy",
+      "matched_authors": [
+        "Azadeh Abravan"
+      ],
+      "title_score": 0.988,
+      "filed": {
+        "collection": "Rejected",
+        "key": "KVW782B3",
+        "doi": "10.1016/j.radonc.2026.111721",
+        "title": "Understanding retention in radiation oncology: quantitative findings from the retention survey by the ESTRO Early Career Committee"
+      }
+    },
+    {
+      "doi": "10.1016/j.jcpo.2026.100868",
+      "title": "UNDERSTANDING RETENTION IN RADIATION ONCOLOGY: QUANTITATIVE FINDINGS FROM THE RETENTION SURVEY BY THE ESTRO EARLY CAREER COMMITTEE",
+      "year": 2026,
+      "venue": "Journal of Cancer Policy",
+      "matched_authors": [
+        "Azadeh Abravan"
+      ],
+      "title_score": 1.0,
+      "filed": {
+        "collection": "Rejected",
+        "key": "KVW782B3",
+        "doi": "10.1016/j.radonc.2026.111721",
+        "title": "Understanding retention in radiation oncology: quantitative findings from the retention survey by the ESTRO Early Career Committee"
+      }
+    }
+  ],
   "authors_with_no_works": [
     "Piyumanga Karunaratne",
     "Sean Foley",
@@ -66,11 +99,11 @@
     "Azadeh Abravan": {
       "since_year": 2026,
       "works_by_identifier": {
-        "orcid": 5
+        "orcid": 7
       },
       "already_filed": 5,
       "new_candidates": 0,
-      "version_updates": 0
+      "version_updates": 2
     },
     "Sam McInerney": {
       "since_year": 2025,

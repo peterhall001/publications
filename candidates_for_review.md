@@ -2,10 +2,17 @@
 
 > **Warning: no works returned for Piyumanga Karunaratne, Sean Foley, Maxine de Araujo, Oliver Llewellyn, Laura Hewitt, Elliot Erskine, Nick Fethers.** Every configured identifier for these people returned nothing from OpenAlex. That usually means their OpenAlex author entity has no ORCID linked, not that they have not published. Check the authorships of a recent paper in OpenAlex and add an `openalex_id`.
 
-Generated 2026-12-17 13:36 UTC. 0 new this run, 0 possible version updates held back.
+Generated 2026-12-18 13:08 UTC. 0 new this run, 2 possible version updates held back.
 
 Windows scanned: Peter Hall from 2015, Mark Stares from 2020, Elizabeth Lemmon from 2015, Azadeh Abravan from 2026, Sam McInerney from 2025, Giovanni Tramonti from 2015, Piyumanga Karunaratne from 2020, Sean Foley from 2026, Colin McLean from 2021, Maxine de Araujo from 2023, Oliver Llewellyn from 2026, Laura Hewitt from 2026, Nicola Symmers from 2019, Lauren Ng from 2026, Maheva Vallet from 2019, Marek Atter from 2020, Elliot Erskine from 2025, Nick Fethers from 2025, Iain Phillips from 2025.
 
+
+## Possible version updates (not added to Review)
+
+The title matches an item already filed under a different DOI, usually a preprint with a published version. Decide by hand whether to replace the DOI on the filed item.
+
+- **2026** UNDERSTANDING RETENTION IN RADIATION ONCOLOGY: QUALITATIVE FINDINGS FROM THE RETENTION SURVEY BY THE ESTRO EARLY CAREER COMMITTEE · [10.1016/j.jcpo.2026.100867](https://doi.org/10.1016/j.jcpo.2026.100867) · Azadeh Abravan · filed in Rejected as `KVW782B3` with DOI `10.1016/j.radonc.2026.111721` (title score 0.988)
+- **2026** UNDERSTANDING RETENTION IN RADIATION ONCOLOGY: QUANTITATIVE FINDINGS FROM THE RETENTION SURVEY BY THE ESTRO EARLY CAREER COMMITTEE · [10.1016/j.jcpo.2026.100868](https://doi.org/10.1016/j.jcpo.2026.100868) · Azadeh Abravan · filed in Rejected as `KVW782B3` with DOI `10.1016/j.radonc.2026.111721` (title score 1.0)
 
 ## Per-author discovery
 
@@ -16,7 +23,7 @@ Works returned by OpenAlex for each identifier in the scan window. A zero agains
 | Peter Hall | 2015 | orcid: 159 | 159 | 0 | 0 |
 | Mark Stares | 2020 | orcid: 37 | 37 | 0 | 0 |
 | Elizabeth Lemmon | 2015 | orcid: 14 | 14 | 0 | 0 |
-| Azadeh Abravan | 2026 | orcid: 5 | 5 | 0 | 0 |
+| Azadeh Abravan | 2026 | orcid: 7 | 5 | 0 | 2 |
 | Sam McInerney | 2025 | orcid: 2 · openalex_id:A5011143294: 2 | 2 | 0 | 0 |
 | Giovanni Tramonti | 2015 | orcid: 6 · openalex_id:A5019431269: 6 | 6 | 0 | 0 |
 | Piyumanga Karunaratne | 2020 | orcid: 0 | 0 | 0 | 0 |
