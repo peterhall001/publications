@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T13:08:09+00:00",
+  "generated_at": "2026-12-19T12:37:05+00:00",
   "source": {
     "zotero_group": "4536042",
     "zotero_collection": "X3G67CXM",
@@ -3755,7 +3755,7 @@
       "doi": "10.1001/jamaoncol.2026.2833",
       "url": "https://doi.org/10.1001/jamaoncol.2026.2833",
       "doi_source": "zotero",
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "is_oa": true,
       "oa_url": "https://doi.org/10.1001/jamaoncol.2026.2833",
       "enriched": true
@@ -4490,7 +4490,7 @@
       "doi": "10.1038/s41598-025-08785-7",
       "url": "https://doi.org/10.1038/s41598-025-08785-7",
       "doi_source": "zotero",
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41598-025-08785-7.pdf",
       "enriched": true
@@ -5336,7 +5336,7 @@
       "doi": "10.3389/fdgth.2025.1637195",
       "url": "https://doi.org/10.3389/fdgth.2025.1637195",
       "doi_source": "zotero",
-      "cited_by_count": 11,
+      "cited_by_count": 12,
       "is_oa": true,
       "oa_url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2025.1637195/pdf",
       "enriched": true
@@ -6906,7 +6906,7 @@
       "doi": "10.1136/bmjspcare-2020-002630",
       "url": "https://doi.org/10.1136/bmjspcare-2020-002630",
       "doi_source": "zotero",
-      "cited_by_count": 71,
+      "cited_by_count": 72,
       "is_oa": true,
       "oa_url": "https://spcare.bmj.com/content/bmjspcare/early/2020/12/01/bmjspcare-2020-002630.full.pdf",
       "enriched": true
@@ -6961,7 +6961,7 @@
       "doi": "10.1136/bmjspcare-2020-002708",
       "url": "https://doi.org/10.1136/bmjspcare-2020-002708",
       "doi_source": "zotero",
-      "cited_by_count": 45,
+      "cited_by_count": 46,
       "is_oa": true,
       "oa_url": "https://spcare.bmj.com/content/bmjspcare/early/2021/02/11/bmjspcare-2020-002708.full.pdf",
       "enriched": true
@@ -7706,7 +7706,7 @@
       "doi": "10.1038/s41591-024-03261-7",
       "url": "https://doi.org/10.1038/s41591-024-03261-7",
       "doi_source": "zotero",
-      "cited_by_count": 321,
+      "cited_by_count": 324,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41591-024-03261-7.pdf",
       "enriched": true
@@ -8248,7 +8248,7 @@
       "doi": "10.1016/j.annonc.2023.10.001",
       "url": "https://doi.org/10.1016/j.annonc.2023.10.001",
       "doi_source": "zotero",
-      "cited_by_count": 300,
+      "cited_by_count": 301,
       "is_oa": true,
       "oa_url": "https://www.annalsofoncology.org/article/S0923753423040188/pdf",
       "enriched": true
@@ -8291,7 +8291,7 @@
       "doi": "10.1007/s11606-023-08405-y",
       "url": "https://doi.org/10.1007/s11606-023-08405-y",
       "doi_source": "zotero",
-      "cited_by_count": 40,
+      "cited_by_count": 41,
       "is_oa": true,
       "oa_url": "https://link.springer.com/content/pdf/10.1007/s11606-023-08405-y.pdf",
       "enriched": true
@@ -9035,7 +9035,7 @@
       "doi": "10.1161/circulationaha.123.064274",
       "url": "https://doi.org/10.1161/circulationaha.123.064274",
       "doi_source": "zotero",
-      "cited_by_count": 129,
+      "cited_by_count": 131,
       "is_oa": true,
       "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.123.064274",
       "enriched": true
@@ -9439,7 +9439,7 @@
       "doi": "10.1016/j.annonc.2022.11.005",
       "url": "https://doi.org/10.1016/j.annonc.2022.11.005",
       "doi_source": "zotero",
-      "cited_by_count": 263,
+      "cited_by_count": 267,
       "is_oa": true,
       "oa_url": "https://www.annalsofoncology.org/article/S0923753422047354/pdf",
       "enriched": true
@@ -10943,7 +10943,7 @@
       "doi": "10.1016/s1470-2045(21)00589-1",
       "url": "https://doi.org/10.1016/s1470-2045(21)00589-1",
       "doi_source": "zotero",
-      "cited_by_count": 611,
+      "cited_by_count": 614,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1470204521005891/pdf",
       "enriched": true
@@ -11238,7 +11238,7 @@
       "doi": "10.1016/j.radonc.2021.11.035",
       "url": "https://doi.org/10.1016/j.radonc.2021.11.035",
       "doi_source": "zotero",
-      "cited_by_count": 32,
+      "cited_by_count": 33,
       "is_oa": true,
       "oa_url": "https://www.thegreenjournal.com/article/S0167814021090411/pdf",
       "enriched": true
@@ -11510,7 +11510,7 @@
       "doi": "10.23889/ijpds.v6i1.1654",
       "url": "https://doi.org/10.23889/ijpds.v6i1.1654",
       "doi_source": "zotero",
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "is_oa": true,
       "oa_url": "https://ijpds.org/article/download/1654/3117",
       "enriched": true
@@ -11784,7 +11784,7 @@
       "doi": "10.1016/s1474-4422(21)00264-7",
       "url": "https://doi.org/10.1016/s1474-4422(21)00264-7",
       "doi_source": "zotero",
-      "cited_by_count": 138,
+      "cited_by_count": 139,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1474442221002647/pdf",
       "enriched": true
@@ -12301,7 +12301,7 @@
       "doi": "10.3389/fnut.2021.734735",
       "url": "https://doi.org/10.3389/fnut.2021.734735",
       "doi_source": "zotero",
-      "cited_by_count": 50,
+      "cited_by_count": 51,
       "is_oa": true,
       "oa_url": "https://www.frontiersin.org/articles/10.3389/fnut.2021.734735/pdf",
       "enriched": true
@@ -12878,7 +12878,7 @@
       "doi": "10.1016/j.esmoop.2021.100331",
       "url": "https://doi.org/10.1016/j.esmoop.2021.100331",
       "doi_source": "zotero",
-      "cited_by_count": 11,
+      "cited_by_count": 12,
       "is_oa": true,
       "oa_url": "https://doi.org/10.1016/j.esmoop.2021.100331",
       "enriched": true
@@ -13068,7 +13068,7 @@
       "doi": "10.1200/jco.19.00368",
       "url": "https://doi.org/10.1200/jco.19.00368",
       "doi_source": "zotero",
-      "cited_by_count": 434,
+      "cited_by_count": 440,
       "is_oa": true,
       "oa_url": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.19.00368",
       "enriched": true
@@ -13287,7 +13287,7 @@
       "doi": "10.1016/s1470-2045(20)30442-3",
       "url": "https://doi.org/10.1016/s1470-2045(20)30442-3",
       "doi_source": "zotero",
-      "cited_by_count": 620,
+      "cited_by_count": 623,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1470204520304423/pdf",
       "enriched": true
@@ -13519,7 +13519,7 @@
       "doi": "10.1007/s40273-019-00869-3",
       "url": "https://doi.org/10.1007/s40273-019-00869-3",
       "doi_source": "zotero",
-      "cited_by_count": 77,
+      "cited_by_count": 79,
       "is_oa": true,
       "oa_url": "https://link.springer.com/content/pdf/10.1007/s40273-019-00869-3.pdf",
       "enriched": true
@@ -14212,7 +14212,7 @@
       "doi": "10.1016/s0140-6736(19)30650-6",
       "url": "https://doi.org/10.1016/s0140-6736(19)30650-6",
       "doi_source": "zotero",
-      "cited_by_count": 322,
+      "cited_by_count": 323,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S0140673619306506/pdf",
       "enriched": true
@@ -14667,7 +14667,7 @@
       "doi": "10.3310/hta23400",
       "url": "https://doi.org/10.3310/hta23400",
       "doi_source": "zotero",
-      "cited_by_count": 163,
+      "cited_by_count": 165,
       "is_oa": true,
       "oa_url": "https://njl-admin.nihr.ac.uk/document/download/2029922",
       "enriched": true
@@ -14953,7 +14953,7 @@
       "doi": "10.1016/j.jclinepi.2018.10.004",
       "url": "https://doi.org/10.1016/j.jclinepi.2018.10.004",
       "doi_source": "zotero",
-      "cited_by_count": 90,
+      "cited_by_count": 91,
       "is_oa": true,
       "oa_url": "https://www.jclinepi.com/article/S0895435618306280/pdf",
       "enriched": true
@@ -15400,7 +15400,7 @@
       "doi": "10.1016/j.jclinepi.2018.02.018",
       "url": "https://doi.org/10.1016/j.jclinepi.2018.02.018",
       "doi_source": "zotero",
-      "cited_by_count": 45,
+      "cited_by_count": 46,
       "is_oa": true,
       "oa_url": "https://www.jclinepi.com/article/S0895435617312787/pdf",
       "enriched": true
@@ -16514,7 +16514,7 @@
       "doi": "10.1007/s40273-016-0391-2",
       "url": "https://doi.org/10.1007/s40273-016-0391-2",
       "doi_source": "zotero",
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "is_oa": true,
       "oa_url": "http://hdl.handle.net/20.500.11820/8f8d2645-3cb3-4301-ad05-163b79f096f2",
       "enriched": true
@@ -16912,7 +16912,7 @@
       "doi": "10.1056/nejmoa1514493",
       "url": "https://doi.org/10.1056/nejmoa1514493",
       "doi_source": "zotero",
-      "cited_by_count": 664,
+      "cited_by_count": 666,
       "is_oa": true,
       "oa_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1514493?articleTools=true",
       "enriched": true
@@ -17081,7 +17081,7 @@
       "doi": "10.1038/bjc.2014.644",
       "url": "https://doi.org/10.1038/bjc.2014.644",
       "doi_source": "zotero",
-      "cited_by_count": 77,
+      "cited_by_count": 79,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/bjc2014644.pdf",
       "enriched": true
