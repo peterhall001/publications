@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:54:43+00:00",
+  "generated_at": "2026-12-22T14:27:15+00:00",
   "default_since_year": 2015,
   "author_windows": {
     "Peter Hall": 2015,
@@ -22,8 +22,171 @@
     "Nick Fethers": 2025,
     "Iain Phillips": 2025
   },
-  "count": 0,
-  "candidates": [],
+  "count": 1,
+  "candidates": [
+    {
+      "doi": "10.1002/wjs.70294",
+      "title": "How Is Colorectal Cancer Care Impacted by Global Crisis in Contrasting Healthcare Systems?—A Descriptive Study From Scotland and Switzerland During the COVID‐19 Pandemic",
+      "year": 2026,
+      "venue": "World Journal of Surgery",
+      "volume": "50",
+      "issue": "4",
+      "pages": "818-828",
+      "cited_by_count": 1,
+      "authors": [
+        "Benjamin Wiesler",
+        "Mathias Worni",
+        "Peter Studer",
+        "Jörn‐Markus Gass",
+        "Jürg Metzger",
+        "Marlies Härtel",
+        "Christian Andreas Nebiker",
+        "Robert Rosenberg",
+        "Raffaele Galli",
+        "Lukas Eisner",
+        "Costa Andreou",
+        "Urs Zingg",
+        "Daniel Stimpfle",
+        "Carsten T. Viehl",
+        "A. Müller",
+        "B Müller",
+        "K. Denhaerynck",
+        "Peter S Hall",
+        "C. Gallagher",
+        "Piyumanga Karunaratne",
+        "Christina Lilley",
+        "M Zuber",
+        "Hugh M. Paterson",
+        "Marco von Strauss"
+      ],
+      "metadata_source": "crossref+openalex",
+      "matched_authors": [
+        "Peter Hall"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "B.",
+          "lastName": "Wiesler"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "M.",
+          "lastName": "Worni"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "P.",
+          "lastName": "Studer"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "J.‐M.",
+          "lastName": "Gass"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "J.",
+          "lastName": "Metzger"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "M.",
+          "lastName": "Hartel"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "C.",
+          "lastName": "Nebiker"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "R.",
+          "lastName": "Rosenberg"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "R.",
+          "lastName": "Galli"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "L.",
+          "lastName": "Eisner"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "C.",
+          "lastName": "Andreou"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "U.",
+          "lastName": "Zingg"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "D.",
+          "lastName": "Stimpfle"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "C. T.",
+          "lastName": "Viehl"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "A.",
+          "lastName": "Müller"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "B.",
+          "lastName": "Müller"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "K.",
+          "lastName": "Denhaerynck"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "P.",
+          "lastName": "Hall"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "C.",
+          "lastName": "Gallagher"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "P.",
+          "lastName": "Karunaratne"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "C.",
+          "lastName": "Lilley"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "M.",
+          "lastName": "Zuber"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "H.",
+          "lastName": "Paterson"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "M.",
+          "lastName": "von Strauss und Torney"
+        }
+      ]
+    }
+  ],
   "version_update_count": 2,
   "version_updates": [
     {
@@ -72,10 +235,10 @@
     "Peter Hall": {
       "since_year": 2015,
       "works_by_identifier": {
-        "orcid": 159
+        "orcid": 162
       },
-      "already_filed": 159,
-      "new_candidates": 0,
+      "already_filed": 161,
+      "new_candidates": 1,
       "version_updates": 0
     },
     "Mark Stares": {
@@ -146,9 +309,9 @@
     "Colin McLean": {
       "since_year": 2021,
       "works_by_identifier": {
-        "orcid": 10
+        "orcid": 11
       },
-      "already_filed": 10,
+      "already_filed": 11,
       "new_candidates": 0,
       "version_updates": 0
     },
