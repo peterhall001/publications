@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:08:37+00:00",
+  "generated_at": "2026-12-26T13:32:26+00:00",
   "default_since_year": 2015,
   "author_windows": {
     "Peter Hall": 2015,
@@ -22,43 +22,131 @@
     "Nick Fethers": 2025,
     "Iain Phillips": 2025
   },
-  "count": 0,
-  "candidates": [],
-  "version_update_count": 2,
-  "version_updates": [
+  "count": 1,
+  "candidates": [
     {
-      "doi": "10.1016/j.jcpo.2026.100867",
-      "title": "UNDERSTANDING RETENTION IN RADIATION ONCOLOGY: QUALITATIVE FINDINGS FROM THE RETENTION SURVEY BY THE ESTRO EARLY CAREER COMMITTEE",
+      "doi": "10.1016/j.ctro.2026.101399",
+      "title": "From perspectives to collective vision: leadership insights from the ESTRO agora future leadership retreat",
       "year": 2026,
-      "venue": "Journal of Cancer Policy",
+      "venue": "Clinical and Translational Radiation Oncology",
+      "volume": "",
+      "issue": "",
+      "pages": "101399",
+      "cited_by_count": 0,
+      "authors": [
+        "Azadeh Abravan",
+        "Marika D’Oria",
+        "atharine H. Clark",
+        "Alessandro J. Cortese",
+        "Stylianos Filopoulos",
+        "Elizabeth Forde",
+        "Chiara Gasparotto",
+        "Matthias Guckenberger",
+        "Jolien Heukelom",
+        "Barbara Alicja Jereczek‐Fossa",
+        "Núria Jornet",
+        "Anna M. Kirby",
+        "Heidi Lyng",
+        "Maximilian Niyazi",
+        "Steven F. Petit",
+        "Carmen Rubio Rodriguez",
+        "Vincenzo Valentini"
+      ],
+      "metadata_source": "crossref+openalex",
       "matched_authors": [
         "Azadeh Abravan"
       ],
-      "title_score": 0.988,
-      "filed": {
-        "collection": "Rejected",
-        "key": "KVW782B3",
-        "doi": "10.1016/j.radonc.2026.111721",
-        "title": "Understanding retention in radiation oncology: quantitative findings from the retention survey by the ESTRO Early Career Committee"
-      }
-    },
-    {
-      "doi": "10.1016/j.jcpo.2026.100868",
-      "title": "UNDERSTANDING RETENTION IN RADIATION ONCOLOGY: QUANTITATIVE FINDINGS FROM THE RETENTION SURVEY BY THE ESTRO EARLY CAREER COMMITTEE",
-      "year": 2026,
-      "venue": "Journal of Cancer Policy",
-      "matched_authors": [
-        "Azadeh Abravan"
-      ],
-      "title_score": 1.0,
-      "filed": {
-        "collection": "Rejected",
-        "key": "KVW782B3",
-        "doi": "10.1016/j.radonc.2026.111721",
-        "title": "Understanding retention in radiation oncology: quantitative findings from the retention survey by the ESTRO Early Career Committee"
-      }
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Azadeh",
+          "lastName": "Abravan"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Marika",
+          "lastName": "D’Oria"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "atharine H.",
+          "lastName": "Clark"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Alessandro J.",
+          "lastName": "Cortese"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Stylianos",
+          "lastName": "Filopoulos"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Elizabeth",
+          "lastName": "Forde"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Chiara",
+          "lastName": "Gasparotto"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Matthias",
+          "lastName": "Guckenberger"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jolien",
+          "lastName": "Heukelom"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Barbara Alicja",
+          "lastName": "Jereczek-Fossa"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Núria",
+          "lastName": "Jornet"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Anna M.",
+          "lastName": "Kirby"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Heidi",
+          "lastName": "Lyng"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Maximilian",
+          "lastName": "Niyazi"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Steven F.",
+          "lastName": "Petit"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Carmen Rubio",
+          "lastName": "Rodriguez"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Vincenzo",
+          "lastName": "Valentini"
+        }
+      ]
     }
   ],
+  "version_update_count": 0,
+  "version_updates": [],
   "authors_with_no_works": [
     "Piyumanga Karunaratne",
     "Sean Foley",
@@ -99,11 +187,11 @@
     "Azadeh Abravan": {
       "since_year": 2026,
       "works_by_identifier": {
-        "orcid": 7
+        "orcid": 6
       },
       "already_filed": 5,
-      "new_candidates": 0,
-      "version_updates": 2
+      "new_candidates": 1,
+      "version_updates": 0
     },
     "Sam McInerney": {
       "since_year": 2025,

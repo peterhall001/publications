@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T14:08:17+00:00",
+  "generated_at": "2026-12-26T13:32:09+00:00",
   "source": {
     "zotero_group": "4536042",
     "zotero_collection": "X3G67CXM",
-    "zotero_library_version": "3716"
+    "zotero_library_version": "3906"
   },
   "count": 211,
   "doi_backfilled": 0,
@@ -12,7 +12,7 @@
     {
       "zotero_key": "V2M7QPXA",
       "item_type": "journalArticle",
-      "title": "<scp>HEalth</scp>\n                    Data Research\n                    <scp>OMOP</scp>\n                    Network (\n                    <scp>HERON</scp>\n                    ‐\n                    <scp>UK</scp>\n                    ), A Real‐World Evidence Federated Network of Hospital and Primary Care Electronic Health Records Including 57 Million Individuals and 7 Data Partners in the United Kingdom",
+      "title": "<scp>HEalth</scp>                     Data Research                     <scp>OMOP</scp>                     Network (                     <scp>HERON</scp>                     ‐                     <scp>UK</scp>                     ), A Real‐World Evidence Federated Network of Hospital and Primary Care Electronic Health Records Including 57 Million Individuals and 7 Data Partners in the United Kingdom",
       "authors": [
         {
           "family": "Campanile",
@@ -5555,7 +5555,7 @@
       "doi": "10.1158/2159-8290.cd-25-0099",
       "url": "https://doi.org/10.1158/2159-8290.cd-25-0099",
       "doi_source": "zotero",
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "is_oa": true,
       "oa_url": "https://research.manchester.ac.uk/en/publications/418e78c0-2216-45c0-8ef4-5ea54f842cc4",
       "enriched": true
@@ -7706,7 +7706,7 @@
       "doi": "10.1038/s41591-024-03261-7",
       "url": "https://doi.org/10.1038/s41591-024-03261-7",
       "doi_source": "zotero",
-      "cited_by_count": 328,
+      "cited_by_count": 327,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41591-024-03261-7.pdf",
       "enriched": true
@@ -7875,7 +7875,7 @@
       "doi": "10.1177/17511437221103692",
       "url": "https://doi.org/10.1177/17511437221103692",
       "doi_source": "zotero",
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "is_oa": true,
       "oa_url": "https://www.research.ed.ac.uk/files/281536039/JICS_ABC_Sepsis_Protocol_Accepted_Proof_.pdf",
       "enriched": true
@@ -8248,7 +8248,7 @@
       "doi": "10.1016/j.annonc.2023.10.001",
       "url": "https://doi.org/10.1016/j.annonc.2023.10.001",
       "doi_source": "zotero",
-      "cited_by_count": 302,
+      "cited_by_count": 301,
       "is_oa": true,
       "oa_url": "https://www.annalsofoncology.org/article/S0923753423040188/pdf",
       "enriched": true
@@ -11784,7 +11784,7 @@
       "doi": "10.1016/s1474-4422(21)00264-7",
       "url": "https://doi.org/10.1016/s1474-4422(21)00264-7",
       "doi_source": "zotero",
-      "cited_by_count": 141,
+      "cited_by_count": 142,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S1474442221002647/pdf",
       "enriched": true
@@ -14212,7 +14212,7 @@
       "doi": "10.1016/s0140-6736(19)30650-6",
       "url": "https://doi.org/10.1016/s0140-6736(19)30650-6",
       "doi_source": "zotero",
-      "cited_by_count": 323,
+      "cited_by_count": 324,
       "is_oa": true,
       "oa_url": "https://www.thelancet.com/article/S0140673619306506/pdf",
       "enriched": true
@@ -16617,7 +16617,7 @@
       "doi": "10.1093/jnci/djw050",
       "url": "https://doi.org/10.1093/jnci/djw050",
       "doi_source": "zotero",
-      "cited_by_count": 227,
+      "cited_by_count": 228,
       "is_oa": true,
       "oa_url": "https://academic.oup.com/jnci/article-pdf/108/9/djw050/24366498/djw050.pdf",
       "enriched": true
@@ -17081,7 +17081,7 @@
       "doi": "10.1038/bjc.2014.644",
       "url": "https://doi.org/10.1038/bjc.2014.644",
       "doi_source": "zotero",
-      "cited_by_count": 79,
+      "cited_by_count": 80,
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/bjc2014644.pdf",
       "enriched": true
